@@ -1,0 +1,3908 @@
+[
+  {
+    "id": "rw-m1-01",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "The spacecraft OSIRIS-REx briefly made contact with the asteroid 101955 Bennu in 2020. NASA scientist Daniella DellaGiustina reports that despite facing the unexpected obstacle of a surface mostly covered in boulders, OSIRIS-REx successfully _______ a sample of the surface, gathering pieces of it to bring back to Earth.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "attached"
+      },
+      {
+        "id": "B",
+        "text": "collected"
+      },
+      {
+        "id": "C",
+        "text": "followed"
+      },
+      {
+        "id": "D",
+        "text": "replaced"
+      }
+    ],
+    "correct": "B",
+    "explanation": "The text says the sample was gathered and brought back to Earth, so \"collected\" is the precise word \u2014 the other choices don't fit the action of gathering surface material.",
+    "source": "PT4 M1 Q1",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Attached\" doesn't fit the context of gathering pieces to bring back \u2014 OSIRIS-REx didn't attach a sample, it collected one.",
+      "C": "\"Followed\" doesn't make sense with a physical sample of surface material \u2014 you can't \"follow\" a sample.",
+      "D": "\"Replaced\" would mean substituting something, which contradicts the idea of gathering and bringing back original material."
+    }
+  },
+  {
+    "id": "rw-m1-02",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "Research conducted by planetary scientist Katarina Miljkovic suggests that the Moon's surface may not accurately _______ early impact events. When the Moon was still forming, its surface was softer, and asteroid or meteoroid impacts would have left less of an impression; thus, evidence of early impacts may no longer be present.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "reflect"
+      },
+      {
+        "id": "B",
+        "text": "receive"
+      },
+      {
+        "id": "C",
+        "text": "evaluate"
+      },
+      {
+        "id": "D",
+        "text": "mimic"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The passage explains evidence of early impacts \"may no longer be present\" \u2014 meaning the surface doesn't accurately show/reflect those events.",
+    "source": "PT4 M1 Q2",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Receive\" doesn't fit \u2014 the surface isn't receiving impact events, it would need to accurately show or represent them.",
+      "C": "\"Evaluate\" implies the surface makes a judgment, which doesn't match the passage's point about physical evidence being erased.",
+      "D": "\"Mimic\" suggests imitation, not the accurate representation/preservation of evidence that the sentence is about."
+    }
+  },
+  {
+    "id": "rw-m1-03",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "Handedness, a preferential use of either the right or left hand, typically is easy to observe in humans. Because this trait is present but less _______ in many other animals, animal-behavior researchers often employ tasks specially designed to reveal individual animals' preferences for a certain hand or paw.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "recognizable"
+      },
+      {
+        "id": "B",
+        "text": "intriguing"
+      },
+      {
+        "id": "C",
+        "text": "significant"
+      },
+      {
+        "id": "D",
+        "text": "useful"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The contrast is with handedness being \"easy to observe\" in humans \u2014 in other animals it's less recognizable/observable, requiring special tasks to reveal it.",
+    "source": "PT4 M1 Q3",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Intriguing\" describes how interesting something is, not how easy it is to observe \u2014 doesn't match the contrast with \"easy to observe\" in humans.",
+      "C": "\"Significant\" describes importance, not observability \u2014 the passage is about how visible/detectable the trait is, not its importance.",
+      "D": "\"Useful\" doesn't fit the comparison being made about ease of observation between species."
+    }
+  },
+  {
+    "id": "rw-m1-04",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "It is by no means _______ to recognize the influence of Dutch painter Hieronymus Bosch on Ali Banisadr's paintings; indeed, Banisadr himself cites Bosch as an inspiration. However, some scholars have suggested that the ancient Mesopotamian poem Epic of Gilgamesh may have had a far greater impact on Banisadr's work.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "substantial"
+      },
+      {
+        "id": "B",
+        "text": "satisfying"
+      },
+      {
+        "id": "C",
+        "text": "unimportant"
+      },
+      {
+        "id": "D",
+        "text": "appropriate"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Banisadr himself confirms the Bosch influence, so recognizing it is a reasonable/appropriate observation, not a difficult or notable feat \u2014 fitting with the \"However\" contrast that follows.",
+    "source": "PT4 M1 Q4",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Substantial\" doesn't fit grammatically or logically with \"by no means substantial to recognize\" \u2014 the sentence needs a word describing the act of recognizing, not size.",
+      "B": "\"Satisfying\" doesn't fit the logical flow \u2014 the sentence is about whether recognizing the influence is difficult or easy, not pleasurable.",
+      "C": "\"Unimportant\" directly contradicts the sentence's point, which affirms the influence is real (\"Banisadr himself cites Bosch as an inspiration\")."
+    }
+  },
+  {
+    "id": "rw-m1-05",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 2,
+    "passage": "The following text is adapted from Susan Glaspell's 1912 short story \"'Out There.'\" An elderly shop owner is looking at a picture that he recently acquired and hopes to sell.\n\nIt did seem that the picture failed to fit in with the rest of the shop. A persuasive young fellow who claimed he was closing out his stock let the old man have it for what he called a song. It was only a little out-of-the-way store which subsisted chiefly on the framing of pictures. The old man looked around at his views of the city, his pictures of cats and dogs, his flaming bits of landscape. \"Don't belong in here,\" he fumed.\n\nAnd yet the old man was secretly proud of his acquisition. There was a hidden dignity in his scowling as he shuffled about pondering the least ridiculous place for the picture.",
+    "stem": "Which choice best states the main purpose of the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To reveal the shop owner's conflicted feelings about the new picture"
+      },
+      {
+        "id": "B",
+        "text": "To convey the shop owner's resentment of the person he got the new picture from"
+      },
+      {
+        "id": "C",
+        "text": "To describe the items that the shop owner most highly prizes"
+      },
+      {
+        "id": "D",
+        "text": "To explain differences between the new picture and other pictures in the shop"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The text shows the shop owner fuming that the picture \"don't belong,\" yet also being \"secretly proud\" of it \u2014 this is a conflicted, mixed reaction.",
+    "source": "PT4 M1 Q5",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "The text doesn't focus on resentment toward the seller \u2014 it focuses on the shop owner's mixed feelings about the picture itself, not the person who sold it to him.",
+      "C": "The text isn't primarily a description of prized items; the other pictures are mentioned only to show contrast with the new one, not as a list of favorites.",
+      "D": "While differences are mentioned, the main purpose is to show the owner's conflicted feelings, not simply catalog how the pictures differ."
+    }
+  },
+  {
+    "id": "rw-m1-06",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 2,
+    "passage": "The following text is from the 1923 poem \"Black Finger\" by Angelina Weld Grimk\u00e9, a Black American writer. A cypress is a type of evergreen tree.\n\nI have just seen a most beautiful thing,\nSlim and still,\nAgainst a gold, gold sky,\nA straight black cypress,\nSensitive,\nExquisite,\nA black finger\nPointing upwards.\nWhy, beautiful still finger, are you black?\nAnd why are you pointing upwards?",
+    "stem": "Which choice best describes the overall structure of the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The speaker assesses a natural phenomenon, then questions the accuracy of her assessment."
+      },
+      {
+        "id": "B",
+        "text": "The speaker describes a distinctive sight in nature, then ponders what meaning to attribute to that sight."
+      },
+      {
+        "id": "C",
+        "text": "The speaker presents an outdoor scene, then considers a human behavior occurring within that scene."
+      },
+      {
+        "id": "D",
+        "text": "The speaker examines her surroundings, then speculates about their influence on her emotional state."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The first half describes the cypress tree; the second half (the two questions) ponders what its blackness and upward direction mean.",
+    "source": "PT4 M1 Q6",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The speaker doesn't question the accuracy of an assessment \u2014 she describes the cypress, then wonders about its meaning/significance, not whether her description was correct.",
+      "C": "The poem doesn't shift to a human behavior within the scene \u2014 it stays focused on the cypress tree and questions about it.",
+      "D": "The poem doesn't turn inward to the speaker's own emotional state \u2014 the questions are directed at the cypress itself (\"why are you black?\")."
+    }
+  },
+  {
+    "id": "rw-m1-07",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 3,
+    "passage": "The following text is from Walt Whitman's 1860 poem \"Calamus 24.\"\n\nI HEAR it is charged against me that I seek to destroy institutions;\nBut really I am neither for nor against institutions\n(What indeed have I in common with them?\u2014\nOr what with the destruction of them?),\nOnly I will establish in the Mannahatta [Manhattan] and in every city of These States, inland and seaboard,\nAnd in the fields and woods, and above every keel [ship] little or large, that dents the water,\nWithout edifices, or rules, or trustees, or any argument,\nThe institution of the dear love of comrades.",
+    "stem": "Which choice best describes the overall structure of the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The speaker questions an increasingly prevalent attitude, then summarizes his worldview."
+      },
+      {
+        "id": "B",
+        "text": "The speaker regrets his isolation from others, then predicts a profound change in society."
+      },
+      {
+        "id": "C",
+        "text": "The speaker concedes his personal shortcomings, then boasts of his many achievements."
+      },
+      {
+        "id": "D",
+        "text": "The speaker addresses a criticism leveled against him, then announces a grand ambition of his."
+      }
+    ],
+    "correct": "D",
+    "explanation": "The speaker opens by addressing the charge (\"it is charged against me\") that he seeks to destroy institutions, then announces his real ambition: establishing \"the institution of the dear love of comrades.\"",
+    "source": "PT4 M1 Q7",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The poem does address a criticism, but it doesn't end with a general worldview summary \u2014 it ends with a specific stated ambition (the \"institution of the dear love of comrades\").",
+      "B": "The speaker doesn't predict a change in society \u2014 he states his own personal intention/ambition, not a societal prediction.",
+      "C": "The speaker doesn't discuss personal shortcomings or boast of achievements \u2014 the poem is about defending against a charge and stating an ambition."
+    }
+  },
+  {
+    "id": "rw-m1-08",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 2,
+    "passage": "The mimosa tree evolved in East Asia, where the beetle Bruchidius terrenus preys on its seeds. In 1785, mimosa trees were introduced to North America, far from any B. terrenus. But evolutionary links between predators and their prey can persist across centuries and continents. Around 2001, B. terrenus was introduced in southeastern North America near where botanist Shu-Mei Chang and colleagues had been monitoring mimosa trees. Within a year, 93 percent of the trees had been attacked by the beetles.",
+    "stem": "Which choice best describes the function of the third sentence in the overall structure of the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It states the hypothesis that Chang and colleagues had set out to investigate using mimosa trees and B. terrenus."
+      },
+      {
+        "id": "B",
+        "text": "It presents a generalization that is exemplified by the discussion of the mimosa trees and B. terrenus."
+      },
+      {
+        "id": "C",
+        "text": "It offers an alternative explanation for the findings of Chang and colleagues."
+      },
+      {
+        "id": "D",
+        "text": "It provides context that clarifies why the species mentioned spread to new locations."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The third sentence states a general claim (evolutionary predator-prey links can persist across time/distance), which the mimosa/beetle case that follows exemplifies.",
+    "source": "PT4 M1 Q8",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The third sentence isn't a hypothesis under investigation \u2014 it's a general statement/claim illustrated by the following example about mimosa trees and the beetle.",
+      "C": "The sentence doesn't offer an alternative explanation for a finding \u2014 no competing finding has been presented yet at that point in the text.",
+      "D": "The sentence isn't specifically explaining why the species spread to new locations \u2014 it's making a broader claim about persistence of predator-prey links, which the following sentences then illustrate."
+    }
+  },
+  {
+    "id": "rw-m1-09",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "Text 1\nConventional wisdom long held that human social systems evolved in stages, beginning with hunter-gatherers forming small bands of members with roughly equal status. The shift to agriculture about 12,000 years ago sparked population growth that led to the emergence of groups with hierarchical structures: associations of clans first, then chiefdoms, and finally, bureaucratic states.\n\nText 2\nIn a 2021 book, anthropologist David Graeber and archaeologist David Wengrow maintain that humans have always been socially flexible, alternately forming systems based on hierarchy and collective ones with decentralized leadership. The authors point to evidence that as far back as 50,000 years ago some hunter-gatherers adjusted their social structures seasonally, at times dispersing in small groups but also assembling into communities that included esteemed individuals.",
+    "stem": "Based on the texts, how would Graeber and Wengrow (Text 2) most likely respond to the \"conventional wisdom\" presented in Text 1?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "By conceding the importance of hierarchical systems but asserting the greater significance of decentralized collective societies"
+      },
+      {
+        "id": "B",
+        "text": "By disputing the idea that developments in social structures have followed a linear progression through distinct stages"
+      },
+      {
+        "id": "C",
+        "text": "By acknowledging that hierarchical roles likely weren't a part of social systems before the rise of agriculture"
+      },
+      {
+        "id": "D",
+        "text": "By challenging the assumption that groupings of hunter-gatherers were among the earliest forms of social structure"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Text 2's evidence (flexible social structures 50,000 years ago, before agriculture) directly disputes Text 1's linear stage progression from equal-status bands to hierarchy only after agriculture.",
+    "source": "PT4 M1 Q9",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "Graeber and Wengrow don't concede the importance of hierarchical systems in a linear sense \u2014 their point is that societies moved fluidly between systems, not that one was more significant.",
+      "C": "This misstates their position \u2014 they argue hierarchical elements existed alongside decentralized ones even among early hunter-gatherers, not that hierarchy was absent before agriculture.",
+      "D": "Their argument isn't about disputing hunter-gatherers as an early social structure \u2014 hunter-gatherers ARE the group in question; their dispute is with the claim of linear stage progression."
+    }
+  },
+  {
+    "id": "rw-m1-10",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 1,
+    "passage": "The following text is adapted from Frances Hodgson Burnett's 1911 novel The Secret Garden. Mary, a young girl, recently found an overgrown hidden garden.\n\nMary was an odd, determined little person, and now she had something interesting to be determined about, she was very much absorbed, indeed. She worked and dug and pulled up weeds steadily, only becoming more pleased with her work every hour instead of tiring of it. It seemed to her like a fascinating sort of play.",
+    "stem": "Which choice best states the main idea of the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Mary hides in the garden to avoid doing her chores."
+      },
+      {
+        "id": "B",
+        "text": "Mary is getting bored with pulling up so many weeds in the garden."
+      },
+      {
+        "id": "C",
+        "text": "Mary is clearing out the garden to create a space to play."
+      },
+      {
+        "id": "D",
+        "text": "Mary feels very satisfied when she's taking care of the garden."
+      }
+    ],
+    "correct": "D",
+    "explanation": "The text says she became \"more pleased with her work every hour instead of tiring of it\" and found it \"a fascinating sort of play\" \u2014 she's satisfied by the gardening itself.",
+    "source": "PT4 M1 Q10",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "There's no mention of Mary avoiding chores \u2014 the text describes her being absorbed and pleased with her work, not escaping responsibilities.",
+      "B": "The text says the opposite \u2014 she becomes \"more pleased with her work every hour instead of tiring of it,\" showing she is NOT getting bored.",
+      "C": "The text doesn't say she's clearing the garden specifically to create play space \u2014 it says the gardening work itself felt like play to her, a subtle but important difference."
+    }
+  },
+  {
+    "id": "rw-m1-11",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 1,
+    "passage": "The following text is from Ezra Pound's 1909 poem \"Hymn III,\" based on the work of Marcantonio Flaminio.\n\nAs a fragile and lovely flower unfolds its gleaming foliage on the breast of the fostering earth, if the dew and the rain draw it forth;\nSo doth my tender mind flourish, if it be fed with the sweet dew of the fostering spirit,\nLacking this, it beginneth straightway to languish, even as a floweret born upon dry earth, if the dew and the rain tend it not.",
+    "stem": "Based on the text, in what way is the human mind like a flower?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It becomes increasingly vigorous with the passage of time."
+      },
+      {
+        "id": "B",
+        "text": "It draws strength from changes in the weather."
+      },
+      {
+        "id": "C",
+        "text": "It requires proper nourishment in order to thrive."
+      },
+      {
+        "id": "D",
+        "text": "It perseveres despite challenging circumstances."
+      }
+    ],
+    "correct": "C",
+    "explanation": "The poem compares the mind needing \"the sweet dew of the fostering spirit\" (nourishment) to a flower needing dew and rain to flourish, and languishing without it.",
+    "source": "PT4 M1 Q11",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The poem doesn't say the mind grows stronger simply with time \u2014 it says the mind flourishes only when properly nourished (fed), similar to a flower needing dew and rain.",
+      "B": "The comparison isn't specifically about weather changes providing strength \u2014 it's about the general need for nourishment (\"dew\" and \"rain\" symbolize sustenance, not weather variability).",
+      "D": "The poem actually says the opposite for a mind lacking nourishment \u2014 it will \"languish\" (weaken), not persevere, without proper feeding."
+    }
+  },
+  {
+    "id": "rw-m1-12",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 2,
+    "passage": "The following text is adapted from Jack London's 1903 novel The Call of the Wild. Buck is a sled dog living with John Thornton in Yukon, Canada.\n\nThornton alone held [Buck]. The rest of mankind was as nothing. Chance travellers might praise or pet him; but he was cold under it all, and from a too demonstrative man he would get up and walk away. When Thornton's partners, Hans and Pete, arrived on the long-expected raft, Buck refused to notice them till he learned they were close to Thornton; after that he tolerated them in a passive sort of way, accepting favors from them as though he favored them by accepting.",
+    "stem": "Which choice best states the main idea of the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Buck has become less social since he began living with Thornton."
+      },
+      {
+        "id": "B",
+        "text": "Buck mistrusts humans and does his best to avoid them."
+      },
+      {
+        "id": "C",
+        "text": "Buck has been especially well liked by most of Thornton's friends."
+      },
+      {
+        "id": "D",
+        "text": "Buck holds Thornton in higher regard than any other person."
+      }
+    ],
+    "correct": "D",
+    "explanation": "The passage emphasizes \"Thornton alone held [Buck]\" and that Buck is cold to others but tolerates Thornton's friends only because of their closeness to Thornton \u2014 showing Thornton is uniquely valued.",
+    "source": "PT4 M1 Q12",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The text doesn't establish a \"before\" state to compare to \u2014 it only describes Buck's current behavior with Thornton, not a change over time.",
+      "B": "Buck doesn't avoid humans entirely \u2014 he tolerates Thornton's partners once he learns they're close to Thornton, showing selective acceptance rather than total avoidance.",
+      "C": "The text says Buck merely \"tolerated\" Thornton's friends \"in a passive sort of way\" \u2014 this doesn't indicate that Buck was especially well liked BY them; it describes Buck's attitude toward them."
+    }
+  },
+  {
+    "id": "rw-m1-13",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 2,
+    "passage": "US States with the Greatest Number of Organic Farms in 2016 \u2014 bar graph values (approx): California ~2,700, Wisconsin ~1,300, New York ~1,050, Pennsylvania ~800, Iowa ~700, Washington ~650.\n\nOrganic farming is a method of growing food that tries to reduce environmental harm by using natural forms of pest control and avoiding fertilizers made with synthetic materials. Organic farms are still a small fraction of the total farms in the United States, but they have been becoming more popular. According to the US Department of Agriculture, in 2016 California had between 2,600 and 2,800 organic farms and _______",
+    "stem": "Which choice most effectively uses data from the graph to complete the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Washington had between 600 and 800 organic farms."
+      },
+      {
+        "id": "B",
+        "text": "New York had fewer than 800 organic farms."
+      },
+      {
+        "id": "C",
+        "text": "Wisconsin and Iowa each had between 1,200 and 1,400 organic farms."
+      },
+      {
+        "id": "D",
+        "text": "Pennsylvania had more than 1,200 organic farms."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Washington's bar falls between 600 and 800 on the graph, matching choice A; the other choices misstate the graphed values for their states.",
+    "source": "PT4 M1 Q13",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "New York's bar on the graph is around 1,050, which is not fewer than 800 \u2014 this choice misreads the graph.",
+      "C": "Wisconsin (~1,300) and Iowa (~700) don't both fall between 1,200 and 1,400 \u2014 Iowa's value is well below that range.",
+      "D": "Pennsylvania's bar is around 800, not more than 1,200 \u2014 this choice misstates the graphed value."
+    }
+  },
+  {
+    "id": "rw-m1-14",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "Biologist Valentina Gomez-Bahamon and her team have investigated two subspecies of the fork-tailed flycatcher bird that live in the same region in Colombia, but one subspecies migrates south for part of the year, and the other doesn't. The researchers found that, due to slight differences in feather shape, the feathers of migratory fork-tailed flycatcher males make a sound during flight that is higher pitched than that made by the feathers of nonmigratory males. The researchers hypothesize that fork-tailed flycatcher females are attracted to the specific sound made by the males of their own subspecies, and that over time the females' preference will drive further genetic and anatomical divergence between the subspecies.",
+    "stem": "Which finding, if true, would most directly support Gomez-Bahamon and her team's hypothesis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The feathers located on the wings of the migratory fork-tailed flycatchers have a narrower shape than those of the nonmigratory birds, which allows them to fly long distances."
+      },
+      {
+        "id": "B",
+        "text": "Over several generations, the sound made by the feathers of migratory male fork-tailed flycatchers grows progressively higher pitched relative to that made by the feathers of nonmigratory males."
+      },
+      {
+        "id": "C",
+        "text": "Fork-tailed flycatchers communicate different messages to each other depending on whether their feathers create high-pitched or low-pitched sounds."
+      },
+      {
+        "id": "D",
+        "text": "The breeding habits of the migratory and nonmigratory fork-tailed flycatchers remained generally the same over several generations."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The hypothesis predicts female preference drives further genetic/anatomical divergence over time \u2014 finding that the pitch difference grows progressively over generations directly supports this predicted divergence.",
+    "source": "PT4 M1 Q14",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This finding is about flight aerodynamics, not about female mate preference or genetic divergence \u2014 it doesn't support the specific hypothesis about sound-driven divergence.",
+      "C": "This finding is about general communication, not specifically about female attraction to pitch driving divergence between subspecies \u2014 off-topic relative to the hypothesis.",
+      "D": "This finding would actually undercut the hypothesis, which predicts further divergence over time \u2014 unchanged breeding habits don't support the idea of divergence being driven."
+    }
+  },
+  {
+    "id": "rw-m1-15",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "Ablation Rates for Three Elements in Cosmic Dust, by Dust Source: iron (SPC 20%, AST 28%, HTC 90%, OCC 98%), potassium (SPC 44%, AST 74%, HTC 97%, OCC 100%), sodium (SPC 45%, AST 75%, HTC 99%, OCC 100%).\n\nEarth's atmosphere is bombarded by cosmic dust originating from several sources: short-period comets (SPCs), particles from the asteroid belt (ASTs), Halley-type comets (HTCs), and Oort cloud comets (OCCs). Some of the dust's material vaporizes in the atmosphere in a process called ablation, and the faster the particles move, the higher the rate of ablation. Astrophysicist Juan Diego Carrillo-Sanchez led a team that calculated average ablation rates for elements in the dust (such as iron and potassium) and showed that material in slower-moving SPC or AST dust has a lower rate than the same material in faster-moving HTC or OCC dust. For example, whereas the average ablation rate for iron from AST dust is 28%, the average rate for _______",
+    "stem": "Which choice most effectively uses data from the table to complete the example?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "iron from SPC dust is 20%."
+      },
+      {
+        "id": "B",
+        "text": "sodium from OCC dust is 100%."
+      },
+      {
+        "id": "C",
+        "text": "iron from HTC dust is 90%."
+      },
+      {
+        "id": "D",
+        "text": "sodium from AST dust is 75%."
+      }
+    ],
+    "correct": "C",
+    "explanation": "The example needs to show the same element (iron) with a higher ablation rate in faster-moving dust (HTC/OCC) compared to the given AST rate of 28% \u2014 iron from HTC dust (90%) fits this comparison.",
+    "source": "PT4 M1 Q15",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "Iron from SPC dust (20%) is actually LOWER than iron from AST dust (28%) \u2014 this contradicts the pattern the example needs to show (faster dust = higher rate).",
+      "B": "This is a true data point, but it's about sodium, not iron \u2014 the example specifically compares the same element (iron) across sources for a valid comparison.",
+      "D": "This is also about sodium rather than iron, breaking the same-element comparison the example is building."
+    }
+  },
+  {
+    "id": "rw-m1-16",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 3,
+    "passage": "Art collectives, like the United States- and Vietnam-based collective The Propeller Group or Cuba's Los Carpinteros, are groups of artists who agree to work together: perhaps for stylistic reasons, or to advance certain shared political ideals, or to help mitigate the costs of supplies and studio space. Regardless of the reasons, art collectives usually involve some collaboration among the artists. Based on a recent series of interviews with various art collectives, an arts journalist claims that this can be difficult for artists who are often used to having sole control over their work.",
+    "stem": "Which quotation from the interviews best illustrates the journalist's claim?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\"The first collective I joined included many amazingly talented artists, and we enjoyed each other's company, but because we had a hard time sharing credit and responsibility for our work, the collective didn't last.\""
+      },
+      {
+        "id": "B",
+        "text": "\"We work together, but that doesn't mean that individual projects are equally the work of all of us. Many of our projects are primarily the responsibility of whoever originally proposed the work to the group.\""
+      },
+      {
+        "id": "C",
+        "text": "\"Having worked as a member of a collective for several years, it's sometimes hard to recall what it was like to work alone without the collective's support. But that support encourages my individual expression rather than limits it.\""
+      },
+      {
+        "id": "D",
+        "text": "\"Sometimes an artist from outside the collective will choose to collaborate with us on a project, but all of those projects fit within the larger themes of the work the collective does on its own.\""
+      }
+    ],
+    "correct": "A",
+    "explanation": "This quotation directly shows the difficulty of sharing credit/responsibility for artists used to sole control \u2014 the collective even dissolved because of this difficulty.",
+    "source": "PT4 M1 Q16",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This quotation shows a collective successfully dividing credit by project, which doesn't illustrate difficulty \u2014 it shows the collective managing collaboration smoothly.",
+      "C": "This quotation actually says collective support \"encourages\" individual expression \"rather than limits it\" \u2014 the opposite of the journalist's claim about difficulty.",
+      "D": "This quotation is about outside collaborators fitting into a theme, not about the artist's own struggle with shared control \u2014 off-topic for the claim."
+    }
+  },
+  {
+    "id": "rw-m1-17",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 2,
+    "passage": "Effects of Mycorrhizal Fungi on 3 Plant Species \u2014 table: Corn (mycorrhizal host: yes) 15.1g with fungi vs 3.8g without; Marigold (yes) 10.2g vs 2.4g; Broccoli (no) 7.5g vs 7g.\n\nMycorrhizal fungi in soil benefits many plants, substantially increasing the mass of some. A student conducted an experiment to illustrate this effect... After several weeks, the student measured the plants' average mass and was surprised to discover that _______",
+    "stem": "Which choice most effectively uses data from the table to complete the statement?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "broccoli grown in soil containing mycorrhizal fungi had a slightly higher average mass than broccoli grown in soil that had been treated to kill fungi."
+      },
+      {
+        "id": "B",
+        "text": "corn grown in soil containing mycorrhizal fungi had a higher average mass than broccoli grown in soil containing mycorrhizal fungi."
+      },
+      {
+        "id": "C",
+        "text": "marigolds grown in soil containing mycorrhizal fungi had a much higher average mass than marigolds grown in soil that had been treated to kill fungi."
+      },
+      {
+        "id": "D",
+        "text": "corn had the highest average mass of all three species grown in soil that had been treated to kill fungi, while marigolds had the lowest."
+      }
+    ],
+    "correct": "A",
+    "explanation": "The \"surprise\" fits broccoli (a nonmycorrhizal species that shouldn't benefit) showing higher mass with fungi (7.5g) than without (7g) \u2014 an unexpected small benefit for a species that isn't supposed to benefit.",
+    "source": "PT4 M1 Q17",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This is a true statement from the table but isn't surprising \u2014 corn (a mycorrhizal host) outperforming broccoli is expected, not an unexpected finding.",
+      "C": "Marigolds benefiting much more from fungi is expected since marigolds are a mycorrhizal host \u2014 not surprising given the passage's setup.",
+      "D": "This comparison (corn highest, marigold lowest, both without fungi) isn't really \"surprising\" in the way the passage sets up \u2014 the surprise is specifically about broccoli (a non-host) still benefiting slightly."
+    }
+  },
+  {
+    "id": "rw-m1-18",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Several artworks found among the ruins of the ancient Roman city of Pompeii depict a female figure fishing with a cupid nearby. Some scholars have asserted that the figure is the goddess Venus, since she is known to have been linked with cupids in Roman culture, but University of Leicester archaeologist Carla Brain suggests that cupids may have also been associated with fishing generally. The fact that a cupid is shown near the female figure, therefore, _______\n\nWhich choice most logically completes the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "is not conclusive evidence that the figure is Venus."
+      },
+      {
+        "id": "B",
+        "text": "suggests that Venus was often depicted fishing."
+      },
+      {
+        "id": "C",
+        "text": "eliminates the possibility that the figure is Venus."
+      },
+      {
+        "id": "D",
+        "text": "would be difficult to account for if the figure is not Venus."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Since Brain suggests cupids may relate to fishing generally (not just Venus), a cupid's presence doesn't conclusively prove the figure is Venus.",
+    "source": "PT4 M1 Q18",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "The passage doesn't claim Venus was \"often\" depicted fishing \u2014 it only notes one possible link between cupids and fishing generally, not a broader pattern about Venus specifically.",
+      "C": "This overstates the case \u2014 Brain's point is that the cupid doesn't conclusively prove the figure IS Venus, not that it proves the figure is definitely NOT Venus.",
+      "D": "This also overstates the case \u2014 since cupids may relate to fishing generally (not just Venus), it would NOT be hard to account for the cupid's presence even if the figure isn't Venus."
+    }
+  },
+  {
+    "id": "rw-m1-19",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "Literary agents estimate that more than half of all nonfiction books credited to a celebrity or other public figure are in fact written by ghostwriters, professional authors who are paid to write other _______ but whose names never appear on book covers.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "people's stories"
+      },
+      {
+        "id": "B",
+        "text": "peoples story's"
+      },
+      {
+        "id": "C",
+        "text": "peoples stories"
+      },
+      {
+        "id": "D",
+        "text": "people's story's"
+      }
+    ],
+    "correct": "A",
+    "explanation": "\"People's\" (plural possessive of \"person\") correctly modifies the plural noun \"stories\" \u2014 no apostrophe needed on \"stories\" itself.",
+    "source": "PT4 M1 Q19",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Peoples\" without an apostrophe isn't possessive, and \"story's\" incorrectly uses a singular possessive for what should be a plural noun (\"stories\").",
+      "C": "\"Peoples\" needs an apostrophe to show possession (\"people's\") \u2014 without it, the phrase doesn't correctly show that the stories belong to the people.",
+      "D": "\"Story's\" incorrectly treats \"stories\" as singular possessive; the sentence needs the plural noun \"stories,\" not a possessive form of a singular story."
+    }
+  },
+  {
+    "id": "rw-m1-20",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "Like other amphibians, the wood frog (Rana sylvatica) is unable to generate its own heat, so during periods of subfreezing temperatures, it _______ by producing large amounts of glucose, a sugar that helps prevent damaging ice from forming inside its cells.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "had survived"
+      },
+      {
+        "id": "B",
+        "text": "survived"
+      },
+      {
+        "id": "C",
+        "text": "would survive"
+      },
+      {
+        "id": "D",
+        "text": "survives"
+      }
+    ],
+    "correct": "D",
+    "explanation": "The passage is in present tense throughout (\"is unable\"), so the verb must match: \"survives.\"",
+    "source": "PT4 M1 Q20",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Had survived\" is past perfect tense, which doesn't match the present-tense description of the wood frog's ongoing biological process (\"is unable to generate\").",
+      "B": "\"Survived\" is simple past tense, inconsistent with the present-tense verbs used elsewhere in the sentence to describe a general, ongoing biological fact.",
+      "C": "\"Would survive\" suggests a conditional or hypothetical situation, but the sentence describes an established biological fact happening in the present."
+    }
+  },
+  {
+    "id": "rw-m1-21",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "After a spate of illnesses as a child, Wilma Rudolph was told she might never walk again. Defying all odds, Rudolph didn't just walk, she _______ the 1960 Summer Olympics in Rome, she won both the 100- and 200-meter dashes and clinched first place for her team in the 4x100-meter relay, becoming the first US woman to win three gold medals in a single Olympics.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ran\u2014fast\u2014during"
+      },
+      {
+        "id": "B",
+        "text": "ran\u2014fast during"
+      },
+      {
+        "id": "C",
+        "text": "ran\u2014fast, during"
+      },
+      {
+        "id": "D",
+        "text": "ran\u2014fast. During"
+      }
+    ],
+    "correct": "D",
+    "explanation": "\"She ran\u2014fast\" is a complete thought that needs to end before the next independent clause (\"During the 1960...she won\"); a period after the dash correctly separates the two sentences.",
+    "source": "PT4 M1 Q21",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "Using two dashes creates confusing punctuation and doesn't properly separate the two independent clauses (\"she ran\u2014fast\" and \"During the 1960...she won\").",
+      "B": "Without any punctuation between \"fast\" and \"during,\" this incorrectly joins two independent clauses without proper separation, creating a run-on.",
+      "C": "A comma alone isn't strong enough to separate two independent clauses \u2014 this creates a comma splice."
+    }
+  },
+  {
+    "id": "rw-m1-22",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "In many of her landscape paintings from the 1970s and 1980s, Lebanese American artist Etel Adnan worked to capture the essence of California's fog-shrouded Mount Tamalpais region through abstraction, using splotches of color to represent the area's features. Interestingly, the triangle representing the mountain itself _______ among the few defined figures in her paintings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "are"
+      },
+      {
+        "id": "B",
+        "text": "have been"
+      },
+      {
+        "id": "C",
+        "text": "were"
+      },
+      {
+        "id": "D",
+        "text": "is"
+      }
+    ],
+    "correct": "D",
+    "explanation": "The subject \"the triangle\" is singular and the passage is in present tense (\"worked...to capture\" describes an ongoing characteristic) \u2014 \"is\" agrees in number and tense.",
+    "source": "PT4 M1 Q22",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Are\" is plural, but the subject \"the triangle\" is singular, creating a subject-verb agreement error.",
+      "B": "\"Have been\" is plural and also implies a completed action, not matching the singular subject or the present-tense description of an ongoing artistic feature.",
+      "C": "\"Were\" is both plural (doesn't match \"the triangle\") and past tense (doesn't match the present-tense context describing the artist's works)."
+    }
+  },
+  {
+    "id": "rw-m1-23",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Seneca sculptor Marie Watt's blanket art comes in a range of shapes and sizes. In 2004, Watt sewed strips of blankets together to craft a 10-by-13-inch _______ in 2014, she arranged folded blankets into two large stacks and then cast them in bronze, creating two curving 18-foot-tall blue-bronze pillars.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "sampler later,"
+      },
+      {
+        "id": "B",
+        "text": "sampler;"
+      },
+      {
+        "id": "C",
+        "text": "sampler,"
+      },
+      {
+        "id": "D",
+        "text": "sampler, later,"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Two independent clauses (\"Watt sewed...sampler\" and \"in 2014, she arranged...pillars\") need a semicolon to join them correctly.",
+    "source": "PT4 M1 Q23",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This creates a run-on by failing to properly separate the two independent clauses with only a comma between \"later\" and the second clause.",
+      "C": "A comma alone is insufficient to join two independent clauses (\"Watt sewed...sampler\" and \"in 2014, she arranged...pillars\") \u2014 this creates a comma splice.",
+      "D": "Like C, this uses only commas to join two independent clauses, which is grammatically insufficient and creates a run-on sentence."
+    }
+  },
+  {
+    "id": "rw-m1-24",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "African American Percy Julian was a scientist and entrepreneur whose work helped people around the world to see. Named in 1999 as one of the greatest achievements by a US chemist in the past hundred years, _______ led to the first mass-produced treatment for glaucoma.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Julian synthesized the alkaloid physostigmine in 1935; it"
+      },
+      {
+        "id": "B",
+        "text": "in 1935 Julian synthesized the alkaloid physostigmine, which"
+      },
+      {
+        "id": "C",
+        "text": "Julian's 1935 synthesis of the alkaloid physostigmine"
+      },
+      {
+        "id": "D",
+        "text": "the alkaloid physostigmine was synthesized by Julian in 1935 and"
+      }
+    ],
+    "correct": "C",
+    "explanation": "The modifier \"Named in 1999 as one of the greatest achievements...\" must modify a noun phrase describing an achievement \u2014 \"Julian's 1935 synthesis\" is that achievement and correctly follows the modifier.",
+    "source": "PT4 M1 Q24",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This creates a dangling modifier \u2014 \"Named in 1999 as one of the greatest achievements\" needs to modify a noun phrase describing an achievement, but \"Julian synthesized...it\" doesn't provide that noun phrase directly after the modifier.",
+      "B": "This also creates a dangling modifier problem \u2014 the modifier needs to attach to a noun describing the achievement itself, not to a full clause about when Julian acted.",
+      "D": "This creates the same dangling modifier issue and awkwardly ends with \"and,\" which doesn't logically connect to \"led to the first mass-produced treatment.\""
+    }
+  },
+  {
+    "id": "rw-m1-25",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "The Arctic-Alpine Botanic Garden in Norway and the Jardim Botanico of Rio de Janeiro in Brazil are two of many botanical gardens around the world dedicated to growing diverse plant _______ fostering scientific research; and educating the public about plant conservation.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "species, both native and nonnative,"
+      },
+      {
+        "id": "B",
+        "text": "species, both native and nonnative;"
+      },
+      {
+        "id": "C",
+        "text": "species; both native and nonnative,"
+      },
+      {
+        "id": "D",
+        "text": "species both native and nonnative,"
+      }
+    ],
+    "correct": "A",
+    "explanation": "This is a list of three items (\"growing...species,...fostering...research; and educating...\") using semicolons between items \u2014 the first item needs a comma to set off the \"both native and nonnative\" aside, matching the comma pattern before \"and educating.\"",
+    "source": "PT4 M1 Q25",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "A semicolon here breaks the parallel structure of the list, which needs a comma to set off the aside \"both native and nonnative\" consistently with the rest of the sentence.",
+      "C": "A semicolon right after \"species\" incorrectly separates the noun from its descriptive aside, breaking the sentence's flow and parallel structure.",
+      "D": "Without a comma before \"both native and nonnative,\" the aside isn't properly set off, creating an unclear, run-together phrase."
+    }
+  },
+  {
+    "id": "rw-m1-26",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Sociologist Alton Okinaka sits on the review board tasked with adding new sites to the Hawai'i Register of Historic Places, which includes Pi'ilanihale Heiau and the 'Opaeka'a Road Bridge. Okinaka doesn't make such decisions _______ all historical designations must be approved by a group of nine other experts from the fields of architecture, archaeology, history, and Hawaiian culture.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "single-handedly, however;"
+      },
+      {
+        "id": "B",
+        "text": "single-handedly; however,"
+      },
+      {
+        "id": "C",
+        "text": "single-handedly, however,"
+      },
+      {
+        "id": "D",
+        "text": "single-handedly however"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Two independent clauses joined by the transition \"however\" need a semicolon before \"however\" and a comma after it.",
+    "source": "PT4 M1 Q26",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "A comma before \"however\" is too weak to separate two independent clauses, and a semicolon after \"however\" is misplaced \u2014 the semicolon needs to come before \"however,\" not after.",
+      "C": "Two commas around \"however\" are insufficient to separate two independent clauses; this creates a comma splice/run-on.",
+      "D": "With no punctuation at all around \"however,\" the two independent clauses run together without any separation, which is grammatically incorrect."
+    }
+  },
+  {
+    "id": "rw-m1-27",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "In 1968, US Congressman John Conyers introduced a bill to establish a national holiday in honor of Dr. Martin Luther King Jr. The bill didn't make it to a vote, but Conyers was determined. He teamed up with Shirley Chisholm, the first Black woman to be elected to Congress, and they resubmitted the bill every session for the next fifteen years. _______ in 1983, the bill passed.\n\nWhich choice completes the text with the most logical transition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Instead,"
+      },
+      {
+        "id": "B",
+        "text": "Likewise,"
+      },
+      {
+        "id": "C",
+        "text": "Finally,"
+      },
+      {
+        "id": "D",
+        "text": "Additionally,"
+      }
+    ],
+    "correct": "C",
+    "explanation": "After fifteen years of resubmitting, the bill's eventual passage is best introduced with \"Finally,\" signaling the end of a long effort.",
+    "source": "PT4 M1 Q27",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Instead\" suggests a substitution or contrast, but the sentence describes the culmination of the same persistent effort described before, not a different action.",
+      "B": "\"Likewise\" suggests similarity to a previous point, but this sentence describes an outcome (the bill passing) after years of effort, not a similar parallel event.",
+      "D": "\"Additionally\" suggests adding another separate point, but this sentence describes the resolution/conclusion of the ongoing effort, which fits better with \"Finally.\""
+    }
+  },
+  {
+    "id": "rw-m1-28",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Geoscientists have long considered Hawaii's Mauna Loa volcano to be Earth's largest shield volcano by volume, measuring approximately 74,000 cubic kilometers. _______ according to a 2020 study by local geoscientist Michael Garcia, Hawaii's Puhahonu shield volcano is significantly larger, boasting a volume of about 148,000 cubic kilometers.\n\nWhich choice completes the text with the most logical transition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Secondly,"
+      },
+      {
+        "id": "B",
+        "text": "Consequently,"
+      },
+      {
+        "id": "C",
+        "text": "Moreover,"
+      },
+      {
+        "id": "D",
+        "text": "However,"
+      }
+    ],
+    "correct": "D",
+    "explanation": "The second sentence contradicts the first (a different volcano is actually larger), so \"However,\" is the logical contrasting transition.",
+    "source": "PT4 M1 Q28",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Secondly\" implies a list of sequential points, but this sentence introduces a contradicting finding, not simply a second item in a list.",
+      "B": "\"Consequently\" implies a cause-and-effect relationship, but the new study's finding isn't a result of the first claim \u2014 it's a contradiction of it.",
+      "C": "\"Moreover\" implies adding supporting information, but the new study's finding contradicts the earlier claim rather than supporting/adding to it."
+    }
+  },
+  {
+    "id": "rw-m1-29",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Samuel Coleridge-Taylor was a prominent classical music composer from England who toured the US three times in the early 1900s. The child of a West African father and an English mother, Coleridge-Taylor emphasized his mixed-race ancestry. For example, he referred to himself as Anglo-African. _______ he incorporated the sounds of traditional African music into his classical music compositions.\n\nWhich choice completes the text with the most logical transition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "In addition,"
+      },
+      {
+        "id": "B",
+        "text": "Actually,"
+      },
+      {
+        "id": "C",
+        "text": "However,"
+      },
+      {
+        "id": "D",
+        "text": "Regardless,"
+      }
+    ],
+    "correct": "A",
+    "explanation": "This is a second example of Coleridge-Taylor emphasizing his mixed-race ancestry (after the \"Anglo-African\" self-reference), so \"In addition,\" logically adds another supporting example.",
+    "source": "PT4 M1 Q29",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Actually\" suggests correcting a misconception, but the sentence is providing another supporting example of the same point (mixed-race ancestry), not correcting anything.",
+      "C": "\"However\" suggests a contrast, but incorporating African music sounds is consistent with (not contrary to) emphasizing mixed-race ancestry.",
+      "D": "\"Regardless\" suggests dismissing a prior point, but this sentence builds on and supports the same idea about mixed-race ancestry, not disregarding it."
+    }
+  },
+  {
+    "id": "rw-m1-30",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "In 2019, researcher Patricia Jurado Gonzalez and food historian Nawal Nasrallah prepared a stew from a 4,000-year-old recipe found on a Mesopotamian clay tablet. When they tasted the dish, known as pasrutum (\"unwinding\"), they found that it had a mild taste and inspired a sense of calm. _______ the researchers, knowing that dishes were sometimes named after their intended effects, theorized that the dish's name, \"unwinding,\" referred to its function: to help ancient diners relax.\n\nWhich choice completes the text with the most logical transition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Therefore,"
+      },
+      {
+        "id": "B",
+        "text": "Alternately,"
+      },
+      {
+        "id": "C",
+        "text": "Nevertheless,"
+      },
+      {
+        "id": "D",
+        "text": "Likewise,"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The researchers' theory follows logically/causally from the taste-testing observation that the dish inspired calm \u2014 \"Therefore,\" shows this cause-and-effect relationship.",
+    "source": "PT4 M1 Q30",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Alternately\" suggests an alternative option, but the researchers' theory is a logical conclusion drawn FROM the taste-test observation, not an alternative to it.",
+      "C": "\"Nevertheless\" suggests a contrast or contradiction, but the theory follows logically and supportively from the taste observation, not in spite of it.",
+      "D": "\"Likewise\" suggests similarity between two separate things, but this sentence describes a conclusion drawn from the previous sentence's evidence, which calls for a cause-effect transition."
+    }
+  },
+  {
+    "id": "rw-m1-31",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Notes: Chemical leavening agents cause carbon dioxide to be released within a liquid batter, making the batter rise as it bakes. Baking soda and baking powder are chemical leavening agents. Baking soda is pure sodium bicarbonate. To produce carbon dioxide, baking soda needs to be mixed with liquid and an acidic ingredient such as honey. Baking powder is a mixture of sodium bicarbonate and an acid. To produce carbon dioxide, baking powder needs to be mixed with liquid but not with an acidic ingredient.\n\nThe student wants to emphasize a difference between baking soda and baking powder. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "To make batters rise, bakers use chemical leavening agents such as baking soda and baking powder."
+      },
+      {
+        "id": "B",
+        "text": "Baking soda and baking powder are chemical leavening agents that, when mixed with other ingredients, cause carbon dioxide to be released within a batter."
+      },
+      {
+        "id": "C",
+        "text": "Baking soda is pure sodium bicarbonate, and honey is a type of acidic ingredient."
+      },
+      {
+        "id": "D",
+        "text": "To produce carbon dioxide within a liquid batter, baking soda needs to be mixed with an acidic ingredient, whereas baking powder does not."
+      }
+    ],
+    "correct": "D",
+    "explanation": "This choice directly states the key difference (baking soda requires an acidic ingredient, baking powder doesn't) using the word \"whereas\" to highlight the contrast.",
+    "source": "PT4 M1 Q31",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This describes what leavening agents do in general without highlighting any difference between baking soda and baking powder specifically \u2014 it doesn't meet the stated goal.",
+      "B": "This also describes a similarity (both release carbon dioxide) rather than the specific difference the student wants to emphasize.",
+      "C": "This states isolated facts about baking soda and honey but doesn't draw the direct comparison/contrast with baking powder that the student's goal requires."
+    }
+  },
+  {
+    "id": "rw-m1-32",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Notes: Soo Sunny Park is a Korean American artist who uses light as her primary medium of expression. She created her work Unwoven Light in 2013. Unwoven Light featured a chain-link fence fitted with iridescent plexiglass tiles. When light passed through the fence, colorful prisms formed.\n\nThe student wants to describe Unwoven Light to an audience unfamiliar with Soo Sunny Park. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Park's 2013 installation Unwoven Light, which included a chain-link fence and iridescent tiles made from plexiglass, featured light as its primary medium of expression."
+      },
+      {
+        "id": "B",
+        "text": "Korean American light artist Soo Sunny Park created Unwoven Light in 2013."
+      },
+      {
+        "id": "C",
+        "text": "The chain-link fence in Soo Sunny Park's Unwoven Light was fitted with tiles made from iridescent plexiglass."
+      },
+      {
+        "id": "D",
+        "text": "In Unwoven Light, a 2013 work by Korean American artist Soo Sunny Park, light formed colorful prisms as it passed through a fence Park had fitted with iridescent tiles."
+      }
+    ],
+    "correct": "D",
+    "explanation": "This choice introduces the artist, the work, and describes what makes it visually distinctive (the light forming prisms), giving an unfamiliar audience the fullest useful picture.",
+    "source": "PT4 M1 Q32",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This describes the piece but doesn't explain what makes it interesting/distinctive (the light forming prisms) as vividly, and buries the key visual detail rather than highlighting it.",
+      "B": "This gives only basic facts (name, artist, date) without describing what the artwork actually looks like or does \u2014 not enough for an audience to understand the piece.",
+      "C": "This describes only the fence detail without mentioning the artist or the overall effect (light forming prisms), leaving out key identifying context."
+    }
+  },
+  {
+    "id": "rw-m1-33",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Notes: Cambodia's Angkor Wat was built in the 1100s to honor the Hindu god Vishnu. It has been a Buddhist temple since the sixteenth century. Decorrelation stretch analysis is a novel digital imaging technique that enhances the contrast between colors in a photograph. Archaeologist Noel Hidalgo Tan applied decorrelation stretch analysis to photographs he had taken of Angkor Wat's plaster walls. Tan's analysis revealed hundreds of images unknown to researchers.\n\nThe student wants to present Tan's research to an audience unfamiliar with Angkor Wat. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Tan photographed Angkor Wat's plaster walls and then applied decorrelation stretch analysis to the photographs."
+      },
+      {
+        "id": "B",
+        "text": "Decorrelation stretch analysis is a novel digital imaging technique that Tan used to enhance the contrast between colors in a photograph."
+      },
+      {
+        "id": "C",
+        "text": "Using a novel digital imaging technique, Tan revealed hundreds of images hidden on the walls of Angkor Wat, a Cambodian temple."
+      },
+      {
+        "id": "D",
+        "text": "Built to honor a Hindu god before becoming a Buddhist temple, Cambodia's Angkor Wat concealed hundreds of images on its plaster walls."
+      }
+    ],
+    "correct": "C",
+    "explanation": "This choice introduces Angkor Wat for an unfamiliar audience (\"a Cambodian temple\") while presenting Tan's key finding (hundreds of hidden images revealed via a novel technique).",
+    "source": "PT4 M1 Q33",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This describes the process Tan used but omits what he actually found (hundreds of hidden images) \u2014 missing the key result that makes the research notable.",
+      "B": "This only defines the imaging technique itself without connecting it to Tan's specific findings at Angkor Wat, missing the point of presenting Tan's research.",
+      "D": "This describes Angkor Wat's history but omits Tan's research and findings entirely \u2014 it doesn't present the research at all, which was the stated goal."
+    }
+  },
+  {
+    "id": "rw-m2-01",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "The fashion resale market, in which consumers purchase secondhand clothing from stores and online sellers, generated nearly $30 billion globally in 2019. Expecting to see continued growth, some analysts _______ that revenues will more than double by 2028.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "produced"
+      },
+      {
+        "id": "B",
+        "text": "denied"
+      },
+      {
+        "id": "C",
+        "text": "worried"
+      },
+      {
+        "id": "D",
+        "text": "predicted"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Analysts expecting growth would make a forecast \u2014 \"predicted\" fits; the other options don't logically pair with expecting continued growth.",
+    "source": "PT4 M2 Q1",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Produced\" doesn't fit \u2014 analysts don't produce revenue growth, they forecast/predict it based on trends.",
+      "B": "\"Denied\" contradicts the context of \"expecting to see continued growth\" \u2014 analysts here are affirming growth will happen, not denying it.",
+      "C": "\"Worried\" doesn't fit the neutral, forward-looking forecast tone of the sentence \u2014 analysts are making a prediction, not expressing anxiety."
+    }
+  },
+  {
+    "id": "rw-m2-02",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Artificially delivering biomolecules to plant cells is an important component of protecting plants from pathogens, but it is difficult to transmit biomolecules through the layers of the plant cell wall. Markita del Carpio Landry and her colleagues have shown that it may be possible to _______ this problem by transmitting molecules through carbon nanotubes, which can cross cell walls.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "conceptualize"
+      },
+      {
+        "id": "B",
+        "text": "neglect"
+      },
+      {
+        "id": "C",
+        "text": "illustrate"
+      },
+      {
+        "id": "D",
+        "text": "overcome"
+      }
+    ],
+    "correct": "D",
+    "explanation": "The passage describes a \"problem\" (difficulty transmitting biomolecules) and a solution (nanotubes that cross cell walls) \u2014 \"overcome\" the problem fits this solution framing.",
+    "source": "PT4 M2 Q2",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Conceptualize\" means to form an idea of something, but the sentence is about solving a practical delivery problem, not forming a concept.",
+      "B": "\"Neglect\" means to ignore, which contradicts the passage's point that researchers found a way to address (not ignore) the transmission problem.",
+      "C": "\"Illustrate\" means to show or demonstrate, but the sentence is about solving/overcoming the transmission problem, not merely showing it."
+    }
+  },
+  {
+    "id": "rw-m2-03",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Particle physicists like Ayana Holloway Arce and Aida El-Khadra spend much of their time _______ what is invisible to the naked eye: using sophisticated technology, they closely examine the behavior of subatomic particles, the smallest detectable parts of matter.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "selecting"
+      },
+      {
+        "id": "B",
+        "text": "inspecting"
+      },
+      {
+        "id": "C",
+        "text": "creating"
+      },
+      {
+        "id": "D",
+        "text": "deciding"
+      }
+    ],
+    "correct": "B",
+    "explanation": "The colon explains the blank: they \"closely examine\" particles, which matches \"inspecting.\"",
+    "source": "PT4 M2 Q3",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Selecting\" means choosing among options, but the sentence describes physicists closely examining subatomic particles, not choosing between them.",
+      "C": "\"Creating\" doesn't fit \u2014 physicists are examining/observing existing particles, not creating them.",
+      "D": "\"Deciding\" doesn't match the description of using technology to closely examine particle behavior \u2014 that's observation, not decision-making."
+    }
+  },
+  {
+    "id": "rw-m2-04",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Anthropologist Kristian J. Carlson and colleagues examined the fossilized clavicle and shoulder bones of a 3.6-million-year-old early hominin known as \"Little Foot.\" They found that these bones were _______ the clavicle and shoulder bones of modern apes that are frequent climbers, such as gorillas and chimpanzees, suggesting that Little Foot had adapted to life in the trees.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "surpassed by"
+      },
+      {
+        "id": "B",
+        "text": "comparable to"
+      },
+      {
+        "id": "C",
+        "text": "independent of"
+      },
+      {
+        "id": "D",
+        "text": "obtained from"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Similarity to climbing apes' bones would suggest tree-adapted anatomy \u2014 \"comparable to\" captures this similarity, supporting the conclusion about adaptation to trees.",
+    "source": "PT4 M2 Q4",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Surpassed by\" would suggest Little Foot's bones were exceeded/outdone by ape bones, which doesn't support the conclusion about similar tree-adapted anatomy.",
+      "C": "\"Independent of\" suggests no relationship between the bones, which contradicts the conclusion that Little Foot had adapted similarly to climbing apes.",
+      "D": "\"Obtained from\" doesn't make logical sense \u2014 Little Foot's bones weren't literally obtained from apes; the comparison is about similarity in shape/structure."
+    }
+  },
+  {
+    "id": "rw-m2-05",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Rydra Wong, the protagonist of Samuel R. Delany's 1966 novel Babel-17, is a poet, an occupation which, in Delany's work, is not _______: nearly a dozen of the characters that populate his novels are poets or writers.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "infallible"
+      },
+      {
+        "id": "B",
+        "text": "atypical"
+      },
+      {
+        "id": "C",
+        "text": "lucrative"
+      },
+      {
+        "id": "D",
+        "text": "tedious"
+      }
+    ],
+    "correct": "B",
+    "explanation": "The fact that many characters are poets/writers shows this occupation is common (not atypical/unusual) in Delany's work.",
+    "source": "PT4 M2 Q5",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Infallible\" means incapable of error, which doesn't logically connect to the point about many characters sharing an occupation (poet).",
+      "C": "\"Lucrative\" means profitable, which isn't the point being made \u2014 the passage is about how common poets are among the characters, not about wealth.",
+      "D": "\"Tedious\" means tiresome, which doesn't connect logically to the point that many characters share this occupation."
+    }
+  },
+  {
+    "id": "rw-m2-06",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "For a 2020 exhibition, photographer and neurobiologist Okunola Jeyifous _______ a series of new images based on a series of alphabet posters from the 1970s known as the \"Black ABCs,\" which featured Black children from Chicago. Jeyifous photographed the now-adult models and layered the photos over magnified images of the models' cells, resulting in what he called \"micro and macro portraiture.\"\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "validated"
+      },
+      {
+        "id": "B",
+        "text": "created"
+      },
+      {
+        "id": "C",
+        "text": "challenged"
+      },
+      {
+        "id": "D",
+        "text": "restored"
+      }
+    ],
+    "correct": "B",
+    "explanation": "The description that follows explains he made new photos combining old and new imagery \u2014 this is creating new images, not validating, challenging, or restoring existing ones.",
+    "source": "PT4 M2 Q6",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Validated\" means confirmed as true, but Jeyifous made new images \u2014 he didn't validate/confirm the old posters.",
+      "C": "\"Challenged\" suggests opposing or disputing something, but the passage describes Jeyifous building on/reimagining the old images, not challenging them.",
+      "D": "\"Restored\" would mean returning something to an original state, but Jeyifous created new layered images, not restored old ones."
+    }
+  },
+  {
+    "id": "rw-m2-07",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "In addition to being an accomplished psychologist himself, Francis Cecil Sumner was a _______ increasing the opportunity for Black students to study psychology, helping to found the psychology department at Howard University, a historically Black university, in 1930.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "proponent of"
+      },
+      {
+        "id": "B",
+        "text": "supplement to"
+      },
+      {
+        "id": "C",
+        "text": "beneficiary of"
+      },
+      {
+        "id": "D",
+        "text": "distraction for"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Founding a department to increase opportunity shows Sumner actively supported/advocated for that goal \u2014 \"proponent of\" fits.",
+    "source": "PT4 M2 Q7",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Supplement to\" doesn't fit \u2014 Sumner actively worked to increase opportunity, which is advocacy, not merely being an addition to something.",
+      "C": "\"Beneficiary of\" would mean Sumner benefited from increased opportunity, but the passage describes him as the one creating that opportunity for others.",
+      "D": "\"Distraction for\" contradicts the passage entirely \u2014 founding a department to increase opportunity is the opposite of being a distraction from it."
+    }
+  },
+  {
+    "id": "rw-m2-08",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Whether the reign of a French monarch such as Hugh Capet or Henry I was historically consequential or relatively uneventful, its trajectory was shaped by questions of legitimacy and therefore cannot be understood without a corollary understanding of the factors that allowed the monarch to _______ his right to hold the throne.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "reciprocate"
+      },
+      {
+        "id": "B",
+        "text": "annotate"
+      },
+      {
+        "id": "C",
+        "text": "buttress"
+      },
+      {
+        "id": "D",
+        "text": "disengage"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Given the emphasis on \"legitimacy,\" the monarch would need to support/reinforce (buttress) his claim to the throne.",
+    "source": "PT4 M2 Q8",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Reciprocate\" means to return an action, which doesn't fit the context of supporting/reinforcing one's own claim to the throne.",
+      "B": "\"Annotate\" means to add explanatory notes, which doesn't fit the context of legitimizing or supporting a claim to rule.",
+      "D": "\"Disengage\" means to withdraw or detach, which is the opposite of what a monarch would need to do to support their legitimacy."
+    }
+  },
+  {
+    "id": "rw-m2-09",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 2,
+    "passage": "Some bird species don't raise their own chicks. Instead, adult females lay their eggs in other nests, next to another bird species' own eggs. Female cuckoos have been seen quickly laying eggs in the nests of other bird species when those birds are out looking for food. After the eggs hatch, the noncuckoo parents will typically raise the cuckoo chicks as if they were their own offspring, even if the cuckoos look very different from the other chicks.",
+    "stem": "Which choice best describes the function of the underlined sentence (\"Female cuckoos have been seen quickly laying eggs...\") in the text as a whole?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It introduces a physical feature of female cuckoos that is described later in the text."
+      },
+      {
+        "id": "B",
+        "text": "It describes the appearance of the cuckoo nests mentioned earlier in the text."
+      },
+      {
+        "id": "C",
+        "text": "It offers a detail about how female cuckoos carry out the behavior discussed in the text."
+      },
+      {
+        "id": "D",
+        "text": "It explains how other birds react to the female cuckoo behavior discussed in the text."
+      }
+    ],
+    "correct": "C",
+    "explanation": "The sentence adds specific detail (quickly, while other birds are away) about how female cuckoos carry out the egg-laying behavior described in the first two sentences.",
+    "source": "PT4 M2 Q9",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The underlined sentence doesn't describe a physical feature of female cuckoos \u2014 it describes an action/behavior (laying eggs quickly while others are away).",
+      "B": "The sentence describes the cuckoo's egg-laying behavior, not the appearance of the nests themselves.",
+      "D": "The sentence describes what the cuckoo does, not how other birds react \u2014 that reaction is described in the following sentences instead."
+    }
+  },
+  {
+    "id": "rw-m2-10",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 2,
+    "passage": "Cats can judge unseen people's positions in space by the sound of their voices and thus react with surprise when the same person calls to them from two different locations in a short span of time. Saho Takagi and colleagues reached this conclusion by measuring cats' levels of surprise based on their ear and head movements while the cats heard recordings of their owners' voices from two speakers spaced far apart. Cats exhibited a low level of surprise when owners' voices were played twice from the same speaker, but they showed a high level of surprise when the voice was played once each from the two different speakers.",
+    "stem": "According to the text, how did the researchers determine the level of surprise displayed by the cats in the study?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "They watched how each cat moved its ears and head."
+      },
+      {
+        "id": "B",
+        "text": "They examined how each cat reacted to the voice of a stranger."
+      },
+      {
+        "id": "C",
+        "text": "They studied how each cat physically interacted with its owner."
+      },
+      {
+        "id": "D",
+        "text": "They tracked how each cat moved around the room."
+      }
+    ],
+    "correct": "A",
+    "explanation": "The text states researchers measured \"cats' levels of surprise based on their ear and head movements.\"",
+    "source": "PT4 M2 Q10",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "The study used the owner's own voice (not a stranger's) played from different locations \u2014 this misrepresents the actual experimental setup.",
+      "C": "The study measured ear and head movements, not physical interaction between the cat and its owner.",
+      "D": "The researchers tracked ear and head movements specifically, not the cat's movement around the room."
+    }
+  },
+  {
+    "id": "rw-m2-11",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "A student performs an experiment testing her hypothesis that a slightly acidic soil environment is more beneficial for the growth of the plant Brassica rapa parachinensis (a vegetable commonly known as choy sum) than a neutral soil environment. She plants sixteen seeds of choy sum in a mixture of equal amounts of coffee grounds (which are highly acidic) and potting soil and another sixteen seeds in potting soil without coffee grounds as the control for the experiment. The two groups of seeds were exposed to the same growing conditions and monitored for three weeks.",
+    "stem": "Which finding, if true, would most directly weaken the student's hypothesis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The choy sum planted in the soil without coffee grounds were significantly taller at the end of the experiment than the choy sum planted in the mixture of soil and coffee grounds."
+      },
+      {
+        "id": "B",
+        "text": "The choy sum grown in the soil without coffee grounds weighed significantly less at the end of the experiment than the choy sum grown in the mixture of soil and coffee grounds."
+      },
+      {
+        "id": "C",
+        "text": "The choy sum seeds planted in the soil without coffee grounds sprouted significantly later in the experiment than did the seeds planted in the mixture of soil and coffee grounds."
+      },
+      {
+        "id": "D",
+        "text": "Significantly fewer of the choy sum seeds planted in the soil without coffee grounds sprouted plants than did the seeds planted in the mixture of soil and coffee grounds."
+      }
+    ],
+    "correct": "A",
+    "explanation": "The hypothesis predicts the acidic (coffee ground) soil is better for growth. A finding that the non-acidic (control) plants grew taller directly contradicts and weakens this hypothesis.",
+    "source": "PT4 M2 Q11",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This would actually support the hypothesis (coffee-ground soil helping growth), not weaken it, since less weight without coffee grounds suggests the acidic soil helped.",
+      "C": "This would also support the hypothesis rather than weaken it \u2014 later sprouting without coffee grounds suggests the acidic soil was beneficial for growth timing.",
+      "D": "This too would support rather than weaken the hypothesis \u2014 fewer sprouts without coffee grounds suggests the acidic soil helped germination."
+    }
+  },
+  {
+    "id": "rw-m2-12",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 2,
+    "passage": "\"The Young Girl\" is a 1920 short story by Katherine Mansfield. In the story, the narrator takes an unnamed seventeen-year-old girl and her younger brother out for a meal. In describing the teenager, Mansfield frequently contrasts the character's pleasant appearance with her unpleasant attitude, as when Mansfield writes of the teenager, _______",
+    "stem": "Which quotation from \"The Young Girl\" most effectively illustrates the claim?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\"I heard her murmur, 'I can't bear flowers on a table.' They had evidently been giving her intense pain, for she positively closed her eyes as I moved them away.\""
+      },
+      {
+        "id": "B",
+        "text": "\"While we waited she took out a little, gold powder-box with a mirror in the lid, shook the poor little puff as though she loathed it, and dabbed her lovely nose.\""
+      },
+      {
+        "id": "C",
+        "text": "\"I saw, after that, she couldn't stand this place a moment longer, and, indeed, she jumped up and turned away while I went through the vulgar act of paying for the tea.\""
+      },
+      {
+        "id": "D",
+        "text": "\"She didn't even take her gloves off. She lowered her eyes and drummed on the table. When a faint violin sounded she winced and bit her lip again. Silence.\""
+      }
+    ],
+    "correct": "B",
+    "explanation": "This quotation directly contrasts pleasant appearance (\"gold powder-box,\" \"lovely nose\") with unpleasant attitude (\"as though she loathed it\") in the same sentence.",
+    "source": "PT4 M2 Q12",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This quotation shows discomfort/pain from flowers, which doesn't specifically contrast pleasant appearance with unpleasant attitude \u2014 it's about a reaction, not appearance vs. attitude.",
+      "C": "This quotation shows the character leaving abruptly and the narrator's discomfort, but doesn't specifically juxtapose her pleasant appearance with unpleasant attitude in one moment.",
+      "D": "This quotation shows nervous, uncomfortable gestures, but doesn't specifically pair a description of pleasant appearance with an unpleasant attitude the way option B does."
+    }
+  },
+  {
+    "id": "rw-m2-13",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "Economic Policy Uncertainty in the United Kingdom, 2005-2010 (bar graph): general economic policy uncertainty roughly tracks between trade policy and tax/spending policy values across years, with general policy uncertainty notably lower than trade policy uncertainty in 2005 and higher than trade policy uncertainty by 2010.\n\nHigh levels of public uncertainty about which economic policies a country will adopt can make planning difficult for businesses... as in the case of the United Kingdom, where general economic policy uncertainty _______",
+    "stem": "Which choice most effectively uses data from the graph to illustrate the claim?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "aligned closely with uncertainty about tax and public spending policy in 2005 but differed from uncertainty about tax and public spending policy by a large amount in 2009."
+      },
+      {
+        "id": "B",
+        "text": "was substantially lower than uncertainty about tax and public spending policy each year from 2005 to 2010."
+      },
+      {
+        "id": "C",
+        "text": "reached its highest level between 2005 and 2010 in the same year that uncertainty about trade policy and tax and public spending policy reached their lowest levels."
+      },
+      {
+        "id": "D",
+        "text": "was substantially lower than uncertainty about trade policy in 2005 and substantially higher than uncertainty about trade policy in 2010."
+      }
+    ],
+    "correct": "D",
+    "explanation": "This choice correctly reflects the graph pattern (general uncertainty much lower than trade policy in 2005, much higher by 2010), illustrating that a general measure doesn't fully reflect specific-area uncertainty.",
+    "source": "PT4 M2 Q13",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This misreads the graph \u2014 the claim about differing by \"a large amount\" specifically in 2009 doesn't match the actual data pattern shown across the full range of years.",
+      "B": "The graph doesn't show general economic uncertainty as lower than tax/spending uncertainty in EVERY year from 2005 to 2010 \u2014 the relationship changes direction over the period.",
+      "C": "The graph doesn't show general uncertainty reaching its highest point in the same year that trade and tax/spending policy reach their lowest points \u2014 this claim isn't supported by the graphed data."
+    }
+  },
+  {
+    "id": "rw-m2-14",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "Linguist Deborah Tannen has cautioned against framing contentious issues in terms of two highly competitive perspectives, such as pro versus con. According to Tannen, this debate-driven approach can strip issues of their complexity and, when used in front of an audience, can be less informative than the presentation of multiple perspectives in a noncompetitive format. To test Tannen's hypothesis, students conducted a study in which they showed participants one of three different versions of local news commentary about the same issue.",
+    "stem": "Which finding from the students' study, if true, would most strongly support Tannen's hypothesis?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "On average, participants perceived commentators in the debate as more knowledgeable about the issue than commentators in the panel."
+      },
+      {
+        "id": "B",
+        "text": "On average, participants perceived commentators in the panel as more knowledgeable about the issue than the single commentator."
+      },
+      {
+        "id": "C",
+        "text": "On average, participants who watched the panel correctly answered more questions about the issue than those who watched the debate or the single commentator did."
+      },
+      {
+        "id": "D",
+        "text": "On average, participants who watched the single commentator correctly answered more questions about the issue than those who watched the debate did."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Tannen's hypothesis is that noncompetitive, multi-perspective formats (like the panel) are more informative than debate. Finding that panel-watchers learned the most (answered more questions correctly) directly supports this.",
+    "source": "PT4 M2 Q14",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This finding would undermine Tannen's hypothesis (that debate format is worse), not support it \u2014 if debate commentators seemed MORE knowledgeable, that favors debate.",
+      "B": "This finding compares two non-debate formats (panel vs. single) without addressing whether debate itself is less effective, so it doesn't directly test Tannen's hypothesis.",
+      "D": "This finding would actually undercut Tannen's hypothesis, since it shows a single commentator (not the noncompetitive panel) performing better than the debate format \u2014 not clearly supporting multi-perspective format specifically."
+    }
+  },
+  {
+    "id": "rw-m2-15",
+    "section": "reading_writing",
+    "domain": "craft_and_structure",
+    "difficulty": 2,
+    "passage": "King Lear is a circa 1606 play by William Shakespeare. In the play, the character of King Lear attempts to test his three daughters' devotion to him. He later expresses regret for his actions, as is evident when he _______",
+    "stem": "Which choice most effectively uses a quotation from King Lear to illustrate the claim?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "says of himself, \"I am a man / more sinned against than sinning.\""
+      },
+      {
+        "id": "B",
+        "text": "says during a growing storm, \"This tempest will not give me leave to ponder / On things would hurt me more.\""
+      },
+      {
+        "id": "C",
+        "text": "says to himself while striking his head, \"Beat at this gate that let thy folly in / And thy dear judgement out!\""
+      },
+      {
+        "id": "D",
+        "text": "says of himself, \"I will do such things\u2014 / What they are yet, I know not; but they shall be / The terrors of the earth!\""
+      }
+    ],
+    "correct": "C",
+    "explanation": "This quotation shows Lear literally punishing himself (\"Beat at this gate\") for his \"folly\" \u2014 direct regret for his actions.",
+    "source": "PT4 M2 Q15",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This quotation expresses self-pity/complaint about being wronged, not regret for his own actions.",
+      "B": "This quotation is about the storm distracting him from painful thoughts, not a direct expression of regret for what he did to his daughters.",
+      "D": "This quotation is Lear vowing future dramatic action (\"terrors of the earth\"), which shows determination/anger, not regret."
+    }
+  },
+  {
+    "id": "rw-m2-16",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Many of William Shakespeare's tragedies address broad themes that still appeal to today's audiences. For instance, Romeo and Juliet...tackles the themes of parents versus children and love versus hate, and the play continues to be read and produced widely around the world. But understanding Shakespeare's so-called history plays can require a knowledge of several centuries of English history. Consequently, _______\n\nWhich choice most logically completes the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "many theatergoers and readers today are likely to find Shakespeare's history plays less engaging than the tragedies."
+      },
+      {
+        "id": "B",
+        "text": "some of Shakespeare's tragedies are more relevant to today's audiences than twentieth-century plays."
+      },
+      {
+        "id": "C",
+        "text": "Romeo and Juliet is the most thematically accessible of all Shakespeare's tragedies."
+      },
+      {
+        "id": "D",
+        "text": "experts in English history tend to prefer Shakespeare's history plays to his other works."
+      }
+    ],
+    "correct": "A",
+    "explanation": "The passage contrasts tragedies (broadly appealing themes) with history plays (requiring specialized historical knowledge) \u2014 the logical consequence is that modern audiences find history plays less accessible/engaging.",
+    "source": "PT4 M2 Q16",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This comparison to twentieth-century plays isn't supported by or relevant to the passage's contrast between Shakespeare's tragedies and history plays specifically.",
+      "C": "The passage doesn't rank Romeo and Juliet against Shakespeare's other tragedies \u2014 it contrasts tragedies generally with history plays.",
+      "D": "The passage doesn't discuss what historians specifically prefer \u2014 it discusses general audiences' likely engagement with the two play types."
+    }
+  },
+  {
+    "id": "rw-m2-17",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": "Ancestral Puebloans...emerged as early as 1500 B.C.E....and dispersed suddenly in the late 1200s C.E., abandoning established villages with systems for farming crops and turkeys. Recent analysis comparing turkey remains at Mesa Verde...to samples from modern turkey populations in the Rio Grande Valley of north central New Mexico determined that the latter birds descended in part from turkeys cultivated at Mesa Verde, with shared genetic markers appearing only after 1280. Thus, researchers concluded that _______",
+    "stem": "Which choice most logically completes the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "conditions of the terrains in the Rio Grande Valley and Mesa Verde had greater similarities in the past than they do today."
+      },
+      {
+        "id": "B",
+        "text": "some Ancestral Puebloans migrated to the Rio Grande Valley in the late 1200s and carried farming practices with them."
+      },
+      {
+        "id": "C",
+        "text": "Indigenous peoples living in the Rio Grande Valley primarily planted crops and did not cultivate turkeys before 1280."
+      },
+      {
+        "id": "D",
+        "text": "the Ancestral Puebloans of Mesa Verde likely adopted the farming practices of Indigenous peoples living in other regions."
+      }
+    ],
+    "correct": "B",
+    "explanation": "Genetic markers shared only after 1280 (right after the 1200s dispersal from Mesa Verde) support the conclusion that dispersing Puebloans brought Mesa Verde turkeys/farming to the Rio Grande Valley.",
+    "source": "PT4 M2 Q17",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The passage's evidence is about turkey genetics, not terrain/soil conditions \u2014 this conclusion isn't supported by the genetic data described.",
+      "C": "This contradicts the logical conclusion \u2014 the genetic evidence suggests Rio Grande Valley turkeys descended FROM Mesa Verde turkeys after 1280, implying turkey cultivation was influenced by the migration, not that it didn't exist before.",
+      "D": "This reverses the direction of influence \u2014 the evidence suggests Mesa Verde Puebloans brought their practices TO the Rio Grande Valley, not that they adopted practices FROM others."
+    }
+  },
+  {
+    "id": "rw-m2-18",
+    "section": "reading_writing",
+    "domain": "information_and_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "One challenge when researching whether holding elected office changes a person's behavior is the problem of ensuring that the experiment has an appropriate control group...Since researchers are unable to control which politicians win elections, they therefore _______\n\nWhich choice most logically completes the text?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "struggle to find valid data about the behavior of politicians who do not currently hold office."
+      },
+      {
+        "id": "B",
+        "text": "can only conduct valid studies with people who have previously held office rather than people who presently hold office."
+      },
+      {
+        "id": "C",
+        "text": "should select a control group of people who differ from office holders in several significant ways."
+      },
+      {
+        "id": "D",
+        "text": "will find it difficult to identify a group of people who can function as an appropriate control group for their studies."
+      }
+    ],
+    "correct": "D",
+    "explanation": "Since researchers can't control who wins elections, they can't reliably assemble a similar-but-not-office-holding control group \u2014 making it hard to identify an appropriate control group.",
+    "source": "PT4 M2 Q18",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This misstates the problem \u2014 the difficulty isn't finding data about non-officeholders, it's finding a valid CONTROL GROUP that's comparable to officeholders.",
+      "B": "This isn't the stated conclusion \u2014 the passage is about the impossibility of controlling who wins elections, not about only studying former officeholders.",
+      "C": "This directly contradicts the passage's logic \u2014 researchers need a control group that IS similar to officeholders, not one that differs in significant ways."
+    }
+  },
+  {
+    "id": "rw-m2-19",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "In his groundbreaking book Bengali Harlem and the Lost Histories of South Asian America, Vivek Bald uses newspaper articles, census records, ships' logs, and memoirs to tell the _______ who made New York City their home in the early twentieth century.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "story's of the South Asian immigrants"
+      },
+      {
+        "id": "B",
+        "text": "story's of the South Asian immigrants'"
+      },
+      {
+        "id": "C",
+        "text": "stories of the South Asian immigrants"
+      },
+      {
+        "id": "D",
+        "text": "stories' of the South Asian immigrant's"
+      }
+    ],
+    "correct": "C",
+    "explanation": "\"Stories\" (plural, no apostrophe) of \"the South Asian immigrants\" (plural, no possessive needed since \"of\" already shows the relationship) is correct.",
+    "source": "PT4 M2 Q19",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "\"Story's\" is singular possessive, but the sentence needs the plural noun \"stories\" (multiple immigrants' stories are being told), not a possessive singular form.",
+      "B": "\"Story's\" is incorrect for the same reason, and \"immigrants'\" possessive isn't needed since \"of the South Asian immigrants\" already correctly shows the relationship without requiring an apostrophe.",
+      "D": "\"Stories'\" (plural possessive) and \"immigrant's\" (singular possessive) don't match \u2014 the sentence needs plain plural \"stories\" and plural \"immigrants,\" not possessive forms of either."
+    }
+  },
+  {
+    "id": "rw-m2-20",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "In her two major series \"Memory Test\" and \"Autobiography,\" painter Howardena Pindell explored themes _______ healing, self-discovery, and memory by cutting and sewing back together pieces of canvas and inserting personal artifacts, such as postcards, into some of the paintings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "of"
+      },
+      {
+        "id": "B",
+        "text": "of,"
+      },
+      {
+        "id": "C",
+        "text": "of\u2014"
+      },
+      {
+        "id": "D",
+        "text": "of:"
+      }
+    ],
+    "correct": "A",
+    "explanation": "\"Themes of healing, self-discovery, and memory\" is a simple prepositional phrase with no punctuation needed after \"of.\"",
+    "source": "PT4 M2 Q20",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "A comma directly after \"of\" incorrectly interrupts the prepositional phrase \"themes of healing, self-discovery, and memory,\" which should flow without punctuation.",
+      "C": "A dash after \"of\" is grammatically incorrect here \u2014 it disrupts the natural prepositional phrase rather than adding a needed pause or emphasis.",
+      "D": "A colon after \"of\" is incorrect because a colon should follow a complete independent clause, not a preposition mid-phrase."
+    }
+  },
+  {
+    "id": "rw-m2-21",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Both Sona Charaipotra...and Dhonielle Clayton...grew up frustrated by the lack of diverse characters in books for young people. In 2011, these two writers joined forces to found CAKE Literary, a book packaging _______ specializes in the creation and promotion of stories told from diverse perspectives for children and young adults.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "company,"
+      },
+      {
+        "id": "B",
+        "text": "company that"
+      },
+      {
+        "id": "C",
+        "text": "company"
+      },
+      {
+        "id": "D",
+        "text": "company, that"
+      }
+    ],
+    "correct": "B",
+    "explanation": "A restrictive relative clause (\"that specializes in...\") identifying which company is needed with no comma before \"that.\"",
+    "source": "PT4 M2 Q21",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "A comma after \"company\" without \"that\" creates an incomplete, grammatically incorrect sentence \u2014 the relative clause needs \"that\" to properly connect.",
+      "C": "Without \"that,\" there's no word connecting \"company\" to the following relative clause \"specializes in...\", creating a run-on/fragment issue.",
+      "D": "A comma before \"that\" is unnecessary and incorrect here since this is a restrictive clause (essential to identifying which company) \u2014 restrictive clauses don't take a comma before \"that.\""
+    }
+  },
+  {
+    "id": "rw-m2-22",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A study led by scientist Rebecca Kirby...found that black bears that eat human food before hibernation have increased levels of a rare carbon isotope, _______ due to the higher 13C levels in corn and cane sugar.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "carbon-13, (13C)"
+      },
+      {
+        "id": "B",
+        "text": "carbon-13 (13C)"
+      },
+      {
+        "id": "C",
+        "text": "carbon-13, (13C),"
+      },
+      {
+        "id": "D",
+        "text": "carbon-13 (13C),"
+      }
+    ],
+    "correct": "D",
+    "explanation": "\"Carbon-13 (13C)\" is an appositive naming the isotope (no comma needed before the parenthetical abbreviation), followed by a comma before the \"due to\" explanatory clause.",
+    "source": "PT4 M2 Q22",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The comma before the parenthetical \"(13C)\" is unnecessary and incorrectly separates the appositive from the noun it renames.",
+      "B": "Without any comma after \"(13C),\" the sentence doesn't properly set off the following \"due to\" explanatory clause, creating an awkward run-together phrase.",
+      "C": "The comma before \"(13C)\" is unnecessary just as in option A, incorrectly breaking up the appositive phrase naming the isotope."
+    }
+  },
+  {
+    "id": "rw-m2-23",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "In 2010, archaeologist Noel Hidalgo Tan was visiting the twelfth-century temple of Angkor Wat in Cambodia when he noticed markings of red paint on the temple _______ the help of digital imaging techniques, he discovered the markings to be part of an elaborate mural containing over 200 paintings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "walls, with"
+      },
+      {
+        "id": "B",
+        "text": "walls with"
+      },
+      {
+        "id": "C",
+        "text": "walls so with"
+      },
+      {
+        "id": "D",
+        "text": "walls. With"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Two independent clauses (\"...markings of red paint on the temple walls\" and \"With the help of digital imaging techniques, he discovered...\") need to be separated by a period.",
+    "source": "PT4 M2 Q23",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "A comma is too weak to separate what are actually two independent clauses (\"...markings...on the temple walls\" and \"With the help...he discovered...\") \u2014 this creates a comma splice.",
+      "B": "With no punctuation at all, this incorrectly runs together two independent clauses without any separation.",
+      "C": "\"So\" doesn't logically connect the two ideas here, and this option still fails to properly punctuate the boundary between the two independent clauses."
+    }
+  },
+  {
+    "id": "rw-m2-24",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Working from an earlier discovery of Charpentier's, chemists Emmanuelle Charpentier and Jennifer Doudna...re-created and then reprogrammed the so-called \"genetic scissors\" of a species of DNA-cleaving bacteria _______ a tool that is revolutionizing the field of gene technology.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "to forge"
+      },
+      {
+        "id": "B",
+        "text": "forging"
+      },
+      {
+        "id": "C",
+        "text": "forged"
+      },
+      {
+        "id": "D",
+        "text": "and forging"
+      }
+    ],
+    "correct": "A",
+    "explanation": "\"To forge\" (infinitive of purpose) correctly shows the purpose/result of re-creating and reprogramming the genetic scissors.",
+    "source": "PT4 M2 Q24",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Forging\" (a gerund/participle) doesn't fit grammatically as well as the infinitive \"to forge,\" which clearly shows purpose/result of the re-creation and reprogramming.",
+      "C": "\"Forged\" (past tense) doesn't logically follow \"re-created and then reprogrammed...bacteria forged a tool\" \u2014 it creates confusing, incorrect verb sequencing.",
+      "D": "\"And forging\" awkwardly tries to add a third verb in a series but doesn't clearly express the purpose/result relationship the sentence needs."
+    }
+  },
+  {
+    "id": "rw-m2-25",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "In 2016, engineer Vanessa Galvez oversaw the installation of 164 bioswales, vegetated channels designed to absorb and divert stormwater, along the streets of Queens, New York. By reducing the runoff flowing into city sewers, _______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "the mitigation of both street flooding and the resulting pollution of nearby waterways has been achieved by bioswales."
+      },
+      {
+        "id": "B",
+        "text": "the bioswales have mitigated both street flooding and the resulting pollution of nearby waterways."
+      },
+      {
+        "id": "C",
+        "text": "the bioswales' mitigation of both street flooding and the resulting pollution of nearby waterways has been achieved."
+      },
+      {
+        "id": "D",
+        "text": "both street flooding and the resulting pollution of nearby waterways have been mitigated by bioswales."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The introductory phrase \"By reducing the runoff...\" must modify the actor doing the reducing \u2014 \"the bioswales\" is the logical subject that follows, avoiding a dangling modifier.",
+    "source": "PT4 M2 Q25",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This creates a dangling modifier \u2014 \"By reducing the runoff\" needs to be followed immediately by the noun performing that reducing action (the bioswales), not by an abstract noun (\"the mitigation\").",
+      "C": "This also creates a dangling modifier issue \u2014 the subject following the introductory phrase should be the bioswales themselves acting, not \"the bioswales' mitigation\" as an abstract noun phrase.",
+      "D": "This creates a dangling modifier too \u2014 the sentence needs to open with the bioswales as the actor performing the reduction, not with \"flooding and pollution\" as the subject."
+    }
+  },
+  {
+    "id": "rw-m2-26",
+    "section": "reading_writing",
+    "domain": "standard_english_conventions",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A study published by Rice University geoscientist Ming Tang in 2019 offers a new explanation for the origin of Earth's _______ structures called arcs, towering ridges that form when a dense oceanic plate subducts under a less dense continental plate...\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "continents geological"
+      },
+      {
+        "id": "B",
+        "text": "continents: geological"
+      },
+      {
+        "id": "C",
+        "text": "continents; geological"
+      },
+      {
+        "id": "D",
+        "text": "continents. Geological"
+      }
+    ],
+    "correct": "B",
+    "explanation": "A colon correctly introduces the explanation/specification of what \"geological structures called arcs\" are.",
+    "source": "PT4 M2 Q26",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "With no punctuation at all, \"continents geological\" incorrectly runs two phrases together without properly introducing the explanatory clarification.",
+      "C": "A semicolon is used to join two independent clauses, but \"geological structures called arcs...\" isn't an independent clause \u2014 it's an explanatory phrase, which calls for a colon instead.",
+      "D": "A period would create a sentence fragment, since \"geological structures called arcs, towering ridges that form when...\" isn't a complete independent sentence on its own."
+    }
+  },
+  {
+    "id": "rw-m2-27",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "During a 2021 launch, Rocket Labs' Electron rocket experienced an unexpected failure: its second-stage booster shut down suddenly after ignition. _______ instead of downplaying the incident, Rocket Labs' CEO publicly acknowledged what happened and apologized for the loss of the rocket's payload...\n\nWhich choice completes the text with the most logical transition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Afterward,"
+      },
+      {
+        "id": "B",
+        "text": "Additionally,"
+      },
+      {
+        "id": "C",
+        "text": "Indeed,"
+      },
+      {
+        "id": "D",
+        "text": "Similarly,"
+      }
+    ],
+    "correct": "A",
+    "explanation": "\"Afterward,\" logically indicates the CEO's response happened after the failure \u2014 a simple time-sequence transition.",
+    "source": "PT4 M2 Q27",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Additionally\" suggests adding a new, separate point, but this sentence describes the sequential response to the failure just described, not an additional unrelated fact.",
+      "C": "\"Indeed\" suggests emphasis or confirmation of a previous statement, but this sentence describes a new action (the CEO's response) that follows in time, not confirms what was just said.",
+      "D": "\"Similarly\" suggests comparison to something alike, but the sentence describes what happened next (a response), not a similar/parallel situation."
+    }
+  },
+  {
+    "id": "rw-m2-28",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "When soil becomes contaminated by toxic metals, it can be removed from the ground and disposed of in a landfill. _______ contaminated soil can be detoxified via phytoremediation: plants that can withstand high concentrations of metals absorb the pollutants...\n\nWhich choice completes the text with the most logical transition?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Alternatively,"
+      },
+      {
+        "id": "B",
+        "text": "Specifically,"
+      },
+      {
+        "id": "C",
+        "text": "For example,"
+      },
+      {
+        "id": "D",
+        "text": "As a result,"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Phytoremediation is presented as a different option/method than removal-and-landfill, so \"Alternatively,\" correctly signals this is an alternative approach.",
+    "source": "PT4 M2 Q28",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Specifically\" suggests narrowing down or clarifying a previous point, but phytoremediation is a different METHOD entirely, not a more specific detail about landfill disposal.",
+      "C": "\"For example\" would suggest phytoremediation is an instance of landfill disposal, but it's actually a separate, alternative method \u2014 not an example of the first method.",
+      "D": "\"As a result\" implies phytoremediation is a consequence of landfill disposal, but the two are independent alternative methods, not cause and effect."
+    }
+  },
+  {
+    "id": "rw-m2-29",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Notes: The Gregorian calendar has 365 days. Because 365 can't be divided evenly by 7, calendar dates fall on a different day of the week each year. The Hanke-Henry permanent calendar has 364 days. Because 364 can be divided evenly by 7, calendar dates fall on the same day of the week each year, supporting more predictable scheduling.\n\nThe student wants to explain an advantage of the Hanke-Henry calendar. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The Gregorian calendar has 365 days, which is one day longer than the Hanke-Henry permanent calendar."
+      },
+      {
+        "id": "B",
+        "text": "Adopting the Hanke-Henry permanent calendar would help solve a problem with the Gregorian calendar."
+      },
+      {
+        "id": "C",
+        "text": "Designed so calendar dates would occur on the same day of the week each year, the Hanke-Henry calendar supports more predictable scheduling than does the Gregorian calendar."
+      },
+      {
+        "id": "D",
+        "text": "The Hanke-Henry permanent calendar was developed as an alternative to the Gregorian calendar, which is currently the most-used calendar in the world."
+      }
+    ],
+    "correct": "C",
+    "explanation": "This choice directly states the advantage (more predictable scheduling) and explains why (same day of week each year), fulfilling the stated goal.",
+    "source": "PT4 M2 Q29",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This states a fact but doesn't explain the actual ADVANTAGE (predictable scheduling) that the Hanke-Henry calendar offers \u2014 it's just a numeric comparison.",
+      "B": "This is vague \u2014 it doesn't explain WHAT problem is solved or HOW, missing the specific advantage the student wants to explain.",
+      "D": "This gives background information about the calendar's origin and the Gregorian calendar's popularity, but doesn't explain the specific scheduling advantage that was the stated goal."
+    }
+  },
+  {
+    "id": "rw-m2-30",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Notes: The Haudenosaunee Confederacy is a nearly 1,000-year-old alliance of six Native nations in the northeastern US, bound by the Great Law of Peace. Historian Bruce Johansen believes the Great Law of Peace influenced the US Constitution (the \"influence theory\"). Johansen cites that Franklin and Jefferson both studied the Confederacy.\n\nThe student wants to present the influence theory to an audience unfamiliar with the Haudenosaunee Confederacy. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Historian Bruce Johansen believes that the Great Law of Peace was very influential."
+      },
+      {
+        "id": "B",
+        "text": "The influence theory is supported by the fact that Benjamin Franklin and Thomas Jefferson both studied the Haudenosaunee Confederacy."
+      },
+      {
+        "id": "C",
+        "text": "The influence theory holds that the principles of the Great Law of Peace, a centuries-old agreement binding six Native nations in the northeastern US, influenced the US Constitution."
+      },
+      {
+        "id": "D",
+        "text": "Native people, including the members of the Haudenosaunee Confederacy, influenced the founding of the US in many different ways."
+      }
+    ],
+    "correct": "C",
+    "explanation": "This choice defines the influence theory clearly while introducing the Confederacy (\"a centuries-old agreement binding six Native nations\") for an unfamiliar audience.",
+    "source": "PT4 M2 Q30",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This is vague and doesn't explain WHAT the influence theory actually claims (that Great Law of Peace principles influenced the Constitution) or introduce the Confederacy for an unfamiliar audience.",
+      "B": "This presents supporting evidence but doesn't first clearly define the influence theory itself or introduce the Haudenosaunee Confederacy, which the student needs for an unfamiliar audience.",
+      "D": "This is too general and vague (\"in many different ways\") \u2014 it doesn't specifically explain the influence theory or introduce the Confederacy as the goal requires."
+    }
+  },
+  {
+    "id": "rw-m2-31",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Notes: Astronomer Todd Henry (1999) studied stars within 10 parsecs of the Sun. The Sun's surface temp (~9,800F) classifies it as a G star. 327 of 357 stars studied were K or M stars (cooler, under 8,900F). 11 of 357 were A or F stars (hotter, over 10,300F).\n\nThe student wants to emphasize how hot the Sun is relative to nearby stars. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "At around 9,800F, which classifies it as a G star, the Sun is hotter than most but not all of the stars within 10 parsecs of it."
+      },
+      {
+        "id": "B",
+        "text": "Astronomer Todd Henry determined that the Sun, at around 9,800F, is a G star, and several other stars within a 10-parsec range are A or F stars."
+      },
+      {
+        "id": "C",
+        "text": "Of the 357 stars within ten parsecs of the Sun, 327 are classified as K or M stars, with surface temperatures under 8,900F."
+      },
+      {
+        "id": "D",
+        "text": "While most of the stars within 10 parsecs of the Sun are classified as K, M, A, or F stars, the Sun is classified as a G star due to its surface temperature of 9,800F."
+      }
+    ],
+    "correct": "A",
+    "explanation": "This choice directly states the comparison goal: the Sun is hotter than most (the 327 K/M stars) but not all (the 11 A/F stars) nearby stars.",
+    "source": "PT4 M2 Q31",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This states facts about the Sun and other star types but doesn't make the direct comparison (hotter than most, not all) that specifically emphasizes how hot the Sun is relative to nearby stars.",
+      "C": "This only mentions the cooler stars (K/M) without mentioning the hotter A/F stars, so it doesn't fully capture the Sun's relative position (hotter than most but not ALL nearby stars).",
+      "D": "This lists star classifications without making the specific relative-heat comparison goal (hotter than most, but not all) that the student wants to emphasize."
+    }
+  },
+  {
+    "id": "rw-m2-32",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Notes: The Atlantic Monthly was first published in 1857, focused on politics, art, and literature. In 2019, historian Cathryn Halverson published Faraway Women and the \"Atlantic Monthly,\" about female authors whose autobiographies appeared in the magazine in the early 1900s, including Juanita Harrison.\n\nThe student wants to introduce Cathryn Halverson's book to an audience already familiar with the Atlantic Monthly. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Cathryn Halverson's Faraway Women and the \"Atlantic Monthly\" discusses female authors whose autobiographies appeared in the magazine in the early 1900s."
+      },
+      {
+        "id": "B",
+        "text": "A magazine called the Atlantic Monthly, referred to in Cathryn Halverson's book title, was first published in 1857."
+      },
+      {
+        "id": "C",
+        "text": "Faraway Women and the \"Atlantic Monthly\" features contributors to the Atlantic Monthly, first published in 1857 as a magazine focusing on politics, art, and literature."
+      },
+      {
+        "id": "D",
+        "text": "An author discussed by Cathryn Halverson is Juanita Harrison, whose autobiography appeared in the Atlantic Monthly in the early 1900s."
+      }
+    ],
+    "correct": "A",
+    "explanation": "Since the audience is already familiar with the magazine, this choice skips re-explaining it and directly introduces the book and its subject matter.",
+    "source": "PT4 M2 Q32",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This focuses on the magazine's publication date, which the audience (already familiar with the Atlantic Monthly) doesn't need \u2014 it doesn't introduce Halverson's book at all.",
+      "C": "This describes the magazine's history and focus areas rather than introducing Halverson's book and its subject matter, which was the actual goal.",
+      "D": "This only gives one specific example (Juanita Harrison) rather than introducing the book's overall subject matter, missing the bigger picture the student needs."
+    }
+  },
+  {
+    "id": "rw-m2-33",
+    "section": "reading_writing",
+    "domain": "expression_of_ideas",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Notes: The magnificent frigatebird feeds mainly on fish, tuna, squid, and other small sea animals. It doesn't dive into water for prey. It snatches prey from the surface with its hook-tipped bill. It also takes food from weaker birds by force (kleptoparasitism).\n\nThe student wants to emphasize a similarity between the two ways a magnificent frigatebird acquires food. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "A magnificent frigatebird never dives into the water, instead using its hook-tipped bill to snatch prey from the surface."
+      },
+      {
+        "id": "B",
+        "text": "Neither of a magnificent frigatebird's two ways of acquiring food requires the bird to dive into the water."
+      },
+      {
+        "id": "C",
+        "text": "Of the magnificent frigatebird's two ways of acquiring food, only one is known as kleptoparasitism."
+      },
+      {
+        "id": "D",
+        "text": "In addition to snatching prey from the water with its hook-tipped bill, a magnificent frigatebird takes food from other birds by force."
+      }
+    ],
+    "correct": "B",
+    "explanation": "This choice explicitly states the shared similarity (\"neither...requires diving\") between both feeding methods, fulfilling the stated goal.",
+    "source": "PT4 M2 Q33",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This only describes the surface-snatching method and doesn't address the similarity between BOTH methods, missing the stated goal of emphasizing a similarity.",
+      "C": "This highlights a DIFFERENCE (only one method is kleptoparasitism) rather than the similarity between the two methods that the student wants to emphasize.",
+      "D": "This describes both methods but doesn't explicitly point out what they have in common \u2014 it just lists them side by side without stating the similarity (neither requires diving)."
+    }
+  },
+  {
+    "id": "math-m1-01",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "A group of students voted on five after-school activities. The bar graph shows the number of students who voted for each activity (approx: Activity 1=30, 2=31, 3=39, 4=43, 5=48). How many students chose activity 3?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25"
+      },
+      {
+        "id": "B",
+        "text": "39"
+      },
+      {
+        "id": "C",
+        "text": "48"
+      },
+      {
+        "id": "D",
+        "text": "50"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Reading the bar graph, activity 3's bar reaches 39 students.",
+    "source": "PT4 M1 Q1",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "25 doesn't match any bar on the graph \u2014 this may come from misreading a gridline rather than the top of the activity 3 bar.",
+      "C": "48 is the value for activity 5, not activity 3 \u2014 this comes from reading the wrong bar on the graph.",
+      "D": "50 is not shown on the graph at all for any activity \u2014 this exceeds the tallest bar (activity 5, at 48)."
+    }
+  },
+  {
+    "id": "math-m1-02",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "What percentage of 300 is 75?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "25%"
+      },
+      {
+        "id": "B",
+        "text": "50%"
+      },
+      {
+        "id": "C",
+        "text": "75%"
+      },
+      {
+        "id": "D",
+        "text": "225%"
+      }
+    ],
+    "correct": "A",
+    "explanation": "75/300 = 0.25 = 25%.",
+    "source": "PT4 M1 Q2",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "50% would mean 75 is half of 150, not a quarter of 300 \u2014 check: 75/300 = 0.25, not 0.5.",
+      "C": "75% would mean 75 is three-quarters of 100, but the base value here is 300, not 100 \u2014 75/300 = 25%, not 75%.",
+      "D": "225% would mean 75 is more than double 300, which isn't possible since 75 is smaller than 300 \u2014 this results from a flipped or miscalculated ratio."
+    }
+  },
+  {
+    "id": "math-m1-03",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "x^2/25 = 36. What is a solution to the given equation?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "30"
+      },
+      {
+        "id": "C",
+        "text": "450"
+      },
+      {
+        "id": "D",
+        "text": "900"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Multiply both sides by 25: x^2 = 900, so x = 30 (or -30). 30 is the answer choice given.",
+    "source": "PT4 M1 Q3",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "6 comes from taking the square root of 36 directly (sqrt(36)=6) without first multiplying both sides by 25 to isolate x^2 \u2014 this skips a required algebra step.",
+      "C": "450 comes from correctly getting x^2=900 but then dividing by 2 instead of taking the square root \u2014 900/2=450 is not the same operation as sqrt(900).",
+      "D": "900 is the value of x^2, not x \u2014 this stops one step short of taking the square root to solve for x."
+    }
+  },
+  {
+    "id": "math-m1-04",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "3 more than 8 times a number x is equal to 83. Which equation represents this situation?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "(3)(8)x = 83"
+      },
+      {
+        "id": "B",
+        "text": "8x = 83 + 3"
+      },
+      {
+        "id": "C",
+        "text": "3x + 8 = 83"
+      },
+      {
+        "id": "D",
+        "text": "8x + 3 = 83"
+      }
+    ],
+    "correct": "D",
+    "explanation": "\"8 times a number x\" is 8x; \"3 more than\" that is 8x + 3, set equal to 83.",
+    "source": "PT4 M1 Q4",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "(3)(8)x=83 incorrectly multiplies 3 and 8 together, but \"3 more than 8 times x\" means adding 3 to the product 8x, not multiplying 3 by 8x.",
+      "B": "8x=83+3 incorrectly moves the 3 to the other side of the equation before it was ever properly placed \u2014 the original relationship is 8x+3=83, and rearranging early like this changes the equation's meaning.",
+      "C": "3x+8=83 swaps which number is multiplied by x \u2014 it should be 8 (from \"8 times a number\") that's multiplied by x, not 3."
+    }
+  },
+  {
+    "id": "math-m1-05",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Hana deposited a fixed amount into her bank account each month. The function f(t) = 100 + 25t gives the amount, in dollars, in Hana's bank account after t monthly deposits. What is the best interpretation of 25 in this context?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "With each monthly deposit, the amount in Hana's bank account increased by $25."
+      },
+      {
+        "id": "B",
+        "text": "Before Hana made any monthly deposits, the amount in her bank account was $25."
+      },
+      {
+        "id": "C",
+        "text": "After 1 monthly deposit, the amount in Hana's bank account was $25."
+      },
+      {
+        "id": "D",
+        "text": "Hana made a total of 25 monthly deposits."
+      }
+    ],
+    "correct": "A",
+    "explanation": "25 is the coefficient of t (the slope) \u2014 each additional monthly deposit (each increase in t by 1) increases the total by $25.",
+    "source": "PT4 M1 Q5",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This describes what would happen at t=0 (before any deposits), which is actually $100 (from the function's constant term), not $25 \u2014 this confuses the roles of the constant (100) and the coefficient (25).",
+      "C": "After 1 deposit, f(1)=100+25(1)=125 dollars total in the account, not $25 \u2014 this mistakes the per-deposit increase for the total account balance.",
+      "D": "This confuses 25 (the dollar amount added per deposit) with a count of deposits \u2014 the variable t represents the number of deposits, and 25 is the dollar rate, not a deposit count."
+    }
+  },
+  {
+    "id": "math-m1-06",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "A customer spent $27 to purchase oranges at $3 per pound. How many pounds of oranges did the customer purchase?",
+    "choices": null,
+    "correct": "9",
+    "explanation": "27 / 3 = 9 pounds.",
+    "source": "PT4 M1 Q6",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m1-07",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Nasir bought 9 storage bins that were each the same price. He used a coupon for $63 off the entire purchase. The cost for the entire purchase after using the coupon was $27. What was the original price, in dollars, for 1 storage bin?",
+    "choices": null,
+    "correct": "10",
+    "explanation": "Original total = 27 + 63 = 90. Per bin = 90/9 = $10.",
+    "source": "PT4 M1 Q7",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m1-08",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "x: 0,1,2 -> f(x): 29,32,35. For the linear function f, the table shows three values of x and their corresponding values of f(x). Which equation defines f(x)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "f(x) = 3x + 29"
+      },
+      {
+        "id": "B",
+        "text": "f(x) = 29x + 32"
+      },
+      {
+        "id": "C",
+        "text": "f(x) = 35x + 29"
+      },
+      {
+        "id": "D",
+        "text": "f(x) = 32x + 35"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Slope = (32-29)/1 = 3, and f(0) = 29, so f(x) = 3x + 29.",
+    "source": "PT4 M1 Q8",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "f(x)=29x+32 incorrectly uses the y-intercept (29) as the slope and a table value (32) as the intercept \u2014 this swaps the roles of slope and intercept.",
+      "C": "f(x)=35x+29 uses the last table value (35) as the slope instead of correctly calculating the slope as the change in f(x) per unit change in x (which is 3).",
+      "D": "f(x)=32x+35 incorrectly uses two of the f(x) table values as the slope and intercept rather than computing the actual slope (3) and intercept (29) from the pattern."
+    }
+  },
+  {
+    "id": "math-m1-09",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Right triangles PQR and STU are similar, where P corresponds to S. Angle R in triangle PQR is a right angle. If the measure of angle Q is 18 degrees, what is the measure of angle S?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "18\u00b0"
+      },
+      {
+        "id": "B",
+        "text": "72\u00b0"
+      },
+      {
+        "id": "C",
+        "text": "82\u00b0"
+      },
+      {
+        "id": "D",
+        "text": "162\u00b0"
+      }
+    ],
+    "correct": "B",
+    "explanation": "In triangle PQR, angle P + angle Q = 90 (since angle R = 90), so angle P = 72\u00b0. Since P corresponds to S, angle S = angle P = 72\u00b0.",
+    "source": "PT4 M1 Q9",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "18\u00b0 would mean angle S equals angle Q directly, but S corresponds to P (not Q) in the similarity statement \u2014 P and Q are different angles in the same triangle.",
+      "C": "82\u00b0 doesn't result from any correct relationship in this triangle \u2014 angle P (which equals angle S) must be 90-18=72\u00b0, since P and Q are complementary (R is the right angle).",
+      "D": "162\u00b0 comes from incorrectly treating angle P and angle Q as supplementary (summing to 180\u00b0) instead of complementary (summing to 90\u00b0, since R is the right angle in the triangle)."
+    }
+  },
+  {
+    "id": "math-m1-10",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "The scatterplot shows the relationship between two variables, x and y, with points generally decreasing from about (1,9) to (9,1). Which equation is the most appropriate linear model for the data shown?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "y = 0.9 + 9.4x"
+      },
+      {
+        "id": "B",
+        "text": "y = 0.9 \u2212 9.4x"
+      },
+      {
+        "id": "C",
+        "text": "y = 9.4 + 0.9x"
+      },
+      {
+        "id": "D",
+        "text": "y = 9.4 \u2212 0.9x"
+      }
+    ],
+    "correct": "D",
+    "explanation": "The data trends downward (negative slope) with a y-intercept near 9-10, matching y = 9.4 \u2212 0.9x.",
+    "source": "PT4 M1 Q10",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "y=0.9+9.4x has a steep positive slope, but the data trends downward (decreasing y as x increases), so the slope should be negative, not positive.",
+      "B": "y=0.9-9.4x has the intercept and slope magnitude swapped compared to the correct model, and the slope (-9.4) is far too steep for the gradual downward trend shown.",
+      "C": "y=9.4+0.9x has a positive slope, but the scatterplot shows a clear downward (negative) trend as x increases, so the slope should be negative."
+    }
+  },
+  {
+    "id": "math-m1-11",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "2.5b + 5r = 80. The given equation describes the relationship between the number of birds, b, and the number of reptiles, r, that can be cared for at a pet care business on a given day. If the business cares for 16 reptiles on a given day, how many birds can it care for on this day?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "40"
+      },
+      {
+        "id": "D",
+        "text": "80"
+      }
+    ],
+    "correct": "A",
+    "explanation": "2.5b + 5(16) = 80 -> 2.5b + 80 = 80 -> 2.5b = 0 -> b = 0.",
+    "source": "PT4 M1 Q11",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "5 doesn't satisfy the equation: 2.5(5)+5(16) = 12.5+80 = 92.5, not 80, so this isn't a valid solution.",
+      "C": "40 doesn't satisfy the equation either: 2.5(40)+5(16) = 100+80 = 180, not 80 \u2014 this may come from a division error like 80/2 rather than correctly solving the equation.",
+      "D": "80 doesn't satisfy the equation: 2.5(80)+5(16) = 200+80 = 280, not 80 \u2014 this appears to just restate the constant from the right side rather than solving for b."
+    }
+  },
+  {
+    "id": "math-m1-12",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A line graphed in the xy-plane passes through approximately (-8,0) and (0,-8) with a steep downward slope. What is an equation of the graph shown?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "y = \u22122x \u2212 8"
+      },
+      {
+        "id": "B",
+        "text": "y = x \u2212 8"
+      },
+      {
+        "id": "C",
+        "text": "y = \u2212x \u2212 8"
+      },
+      {
+        "id": "D",
+        "text": "y = 2x \u2212 8"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The line has y-intercept -8 and a slope of -2 based on the graphed points, giving y = -2x - 8.",
+    "source": "PT4 M1 Q12",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "y=x-8 uses a slope of 1, but the graph shows a much steeper decline \u2014 the actual slope is -2, not 1.",
+      "C": "y=-x-8 uses a slope of -1, which is not steep enough to match the graphed line \u2014 the correct slope is -2.",
+      "D": "y=2x-8 has a positive slope, but the graph shows a line going downward from left to right (negative slope), not upward."
+    }
+  },
+  {
+    "id": "math-m1-13",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "If x/8 = 5, what is the value of 8/x?",
+    "choices": null,
+    "correct": "0.2",
+    "explanation": "x = 40, so 8/x = 8/40 = 1/5 = 0.2.",
+    "source": "PT4 M1 Q13",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m1-14",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "24x + y = 48\n6x + y = 72\nThe solution to the given system of equations is (x, y). What is the value of y?",
+    "choices": null,
+    "correct": "80",
+    "explanation": "Subtracting: 18x = -24, so x = -4/3. Then y = 48 - 24(-4/3) = 48 + 32 = 80.",
+    "source": "PT4 M1 Q14",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m1-15",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Line t in the xy-plane has a slope of -1/3 and passes through the point (9, 10). Which equation defines line t?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "y = 13x \u2212 1/3"
+      },
+      {
+        "id": "B",
+        "text": "y = 9x + 10"
+      },
+      {
+        "id": "C",
+        "text": "y = \u2212x/3 + 10"
+      },
+      {
+        "id": "D",
+        "text": "y = \u2212x/3 + 13"
+      }
+    ],
+    "correct": "D",
+    "explanation": "y - 10 = -1/3(x - 9) -> y = -x/3 + 3 + 10 = -x/3 + 13.",
+    "source": "PT4 M1 Q15",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "y=13x-1/3 swaps the slope and the constant term entirely \u2014 the actual slope is -1/3 (given) and the y-intercept should be calculated as 13, not the reverse.",
+      "B": "y=9x+10 incorrectly uses the point's x-coordinate (9) as the slope and the y-coordinate (10) as the y-intercept, ignoring the actual given slope of -1/3.",
+      "C": "y=-x/3+10 correctly uses the given slope but incorrectly uses 10 (the point's y-coordinate) directly as the y-intercept without solving the point-slope equation for the actual intercept, which is 13."
+    }
+  },
+  {
+    "id": "math-m1-16",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "The function f(x) = 206(1.034)^x models the value, in dollars, of a certain bank account by the end of each year from 1957 through 1972, where x is the number of years after 1957. Which is the best interpretation of \"f(5) is approximately equal to 243\" in this context?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The value of the bank account is estimated to be approximately 5 dollars greater in 1962 than in 1957."
+      },
+      {
+        "id": "B",
+        "text": "The value of the bank account is estimated to be approximately 243 dollars in 1962."
+      },
+      {
+        "id": "C",
+        "text": "The value, in dollars, of the bank account is estimated to be approximately 5 times greater in 1962 than in 1957."
+      },
+      {
+        "id": "D",
+        "text": "The value of the bank account is estimated to increase by approximately 243 dollars every 5 years between 1957 and 1972."
+      }
+    ],
+    "correct": "B",
+    "explanation": "x=5 corresponds to 1957+5=1962, and f(5)=243 means the account value is approximately $243 in that year.",
+    "source": "PT4 M1 Q16",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This describes a $5 increase, confusing the input value (x=5, meaning 5 years after 1957) with a dollar amount \u2014 5 is a year count, not a dollar figure.",
+      "C": "This describes a multiplicative \"5 times greater\" relationship that doesn't match the given information \u2014 f(5)=243 gives an absolute dollar value, not a growth multiple relative to 1957.",
+      "D": "This misinterprets exponential growth as a fixed additive amount every 5 years, but exponential functions like this one grow by a percentage each year, not a constant dollar amount per interval."
+    }
+  },
+  {
+    "id": "math-m1-17",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "For a certain rectangular region, the ratio of its length to its width is 35 to 10. If the width of the rectangular region increases by 7 units, how must the length change to maintain this ratio?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It must decrease by 24.5 units."
+      },
+      {
+        "id": "B",
+        "text": "It must increase by 24.5 units."
+      },
+      {
+        "id": "C",
+        "text": "It must decrease by 7 units."
+      },
+      {
+        "id": "D",
+        "text": "It must increase by 7 units."
+      }
+    ],
+    "correct": "B",
+    "explanation": "The ratio 35:10 simplifies to 3.5:1. If width increases by 7, length must increase by 3.5 x 7 = 24.5 to maintain the ratio.",
+    "source": "PT4 M1 Q17",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "A decrease of 24.5 units would go the wrong direction \u2014 since the ratio must stay constant and width is increasing, length must also increase (not decrease) to maintain the same proportion.",
+      "C": "A decrease of 7 units goes the wrong direction (length must increase, not decrease) and also incorrectly assumes the length changes by the same raw amount as the width, ignoring the 3.5:1 ratio.",
+      "D": "An increase of 7 units incorrectly assumes length changes by the same amount as width, but since the ratio is 3.5:1 (not 1:1), length must change by 3.5 times as much as width."
+    }
+  },
+  {
+    "id": "math-m1-18",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Square P has a side length of x inches. Square Q has a perimeter that is 176 inches greater than the perimeter of square P. The function f gives the area of square Q, in square inches. Which of the following defines f?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "f(x) = (x + 44)^2"
+      },
+      {
+        "id": "B",
+        "text": "f(x) = (x + 176)^2"
+      },
+      {
+        "id": "C",
+        "text": "f(x) = (176x + 44)^2"
+      },
+      {
+        "id": "D",
+        "text": "f(x) = (176x + 176)^2"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Perimeter of P = 4x. Perimeter of Q = 4x + 176, so side of Q = x + 44. Area of Q = (x+44)^2.",
+    "source": "PT4 M1 Q18",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "f(x)=(x+176)^2 uses the full perimeter difference (176) as the side-length increase, but 176 is the difference in PERIMETER, and since perimeter=4\u00d7side, the side length only increases by 176/4=44.",
+      "C": "f(x)=(176x+44)^2 incorrectly multiplies x by 176 inside the expression, which doesn't correctly represent \"a side length of x inches\" plus an increase of 44 inches.",
+      "D": "f(x)=(176x+176)^2 makes the same error as C (multiplying x by 176) and also uses 176 instead of the correctly divided value of 44 for the side length increase."
+    }
+  },
+  {
+    "id": "math-m1-19",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "14x/(7y) = 2*sqrt(w+19). The given equation relates the distinct positive real numbers w, x, and y. Which equation correctly expresses w in terms of x and y?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "w = sqrt(x/y) \u2212 19"
+      },
+      {
+        "id": "B",
+        "text": "w = sqrt(28x/(14y)) \u2212 19"
+      },
+      {
+        "id": "C",
+        "text": "w = (x/y)^2 \u2212 19"
+      },
+      {
+        "id": "D",
+        "text": "w = (28x/(14y))^2 \u2212 19"
+      }
+    ],
+    "correct": "C",
+    "explanation": "14x/(7y) simplifies to 2x/y. So 2x/y = 2sqrt(w+19) -> x/y = sqrt(w+19) -> (x/y)^2 = w+19 -> w = (x/y)^2 - 19.",
+    "source": "PT4 M1 Q19",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "w=sqrt(x/y)-19 takes a square root where the correct operation is squaring \u2014 since the original equation has a square root on the right side, isolating w requires squaring both sides, not taking another root.",
+      "B": "w=sqrt(28x/14y)-19 doesn't correctly simplify 14x/(7y) to 2x/y first, and also incorrectly applies a square root instead of squaring to undo the square root in the original equation.",
+      "D": "w=(28x/14y)^2-19 fails to simplify 28x/14y down to 2x/y before squaring, carrying an unsimplified fraction into the final answer instead of the reduced x/y."
+    }
+  },
+  {
+    "id": "math-m1-20",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "Point O is the center of a circle. The measure of arc RS on this circle is 100\u00b0. What is the measure, in degrees, of its associated angle ROS?",
+    "choices": null,
+    "correct": "100",
+    "explanation": "A central angle has the same measure as its intercepted arc, so angle ROS = 100\u00b0.",
+    "source": "PT4 M1 Q20",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m1-21",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "The expression 6*(3^5 * x^45)^(1/5) * (2^8 * x)^(1/8) is equivalent to a*x^b, where a and b are positive constants and x > 1. What is the value of a + b?",
+    "choices": null,
+    "correct": "45.125",
+    "explanation": "(3^5*x^45)^(1/5) = 3*x^9, so 6*3*x^9 = 18x^9. (2^8*x)^(1/8) = 2*x^(1/8). Combined: 36*x^(9+1/8) = 36x^(73/8). a+b = 36 + 73/8 = 45.125.",
+    "source": "PT4 M1 Q21",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m1-22",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A right triangle has sides of length 2*sqrt(2), 6*sqrt(2), and sqrt(80) units. What is the area of the triangle, in square units?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "8*sqrt(2) + sqrt(80)"
+      },
+      {
+        "id": "B",
+        "text": "12"
+      },
+      {
+        "id": "C",
+        "text": "24*sqrt(80)"
+      },
+      {
+        "id": "D",
+        "text": "24"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Check: (2sqrt2)^2 + (6sqrt2)^2 = 8+72 = 80 = (sqrt80)^2, so the two shorter sides are legs. Area = 0.5 * 2sqrt2 * 6sqrt2 = 0.5*24 = 12.",
+    "source": "PT4 M1 Q22",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "8*sqrt(2)+sqrt(80) adds side lengths together rather than correctly calculating area, which requires multiplying the two legs and taking half: 0.5 \u00d7 2sqrt(2) \u00d7 6sqrt(2) = 12.",
+      "C": "24*sqrt(80) incorrectly incorporates the hypotenuse length into an area-like calculation rather than using only the two legs (2sqrt(2) and 6sqrt(2)) with the area formula.",
+      "D": "24 is exactly double the correct area of 12 \u2014 this comes from forgetting to multiply by 1/2 in the triangle area formula (Area = 1/2 \u00d7 base \u00d7 height)."
+    }
+  },
+  {
+    "id": "math-m1-23",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "The expression 4x^2 + bx \u2212 45, where b is a constant, can be rewritten as (hx + k)(x + j), where h, k, and j are integer constants. Which of the following must be an integer?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "b/h"
+      },
+      {
+        "id": "B",
+        "text": "b/k"
+      },
+      {
+        "id": "C",
+        "text": "45/h"
+      },
+      {
+        "id": "D",
+        "text": "45/k"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Since the x-coefficient of the second factor is 1, h*1=4 fixes h=4 (not necessarily making b/h or 45/h integers). Since kj = -45 with k, j integers, k must divide 45, making 45/k an integer.",
+    "source": "PT4 M1 Q23",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "b/h isn't guaranteed to be an integer \u2014 while h is fixed at 4 (since the second factor's x-coefficient is 1), b itself isn't guaranteed to be divisible by 4.",
+      "B": "b/k isn't guaranteed to be an integer either \u2014 there's no rule forcing b to be evenly divisible by k specifically.",
+      "C": "45/h isn't guaranteed to be an integer \u2014 since h=4 is fixed, 45/4=11.25 is not an integer, so this expression doesn't have to produce a whole number."
+    }
+  },
+  {
+    "id": "math-m1-24",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "y = 2x^2 \u2212 21x + 64\ny = 3x + a\nIn the given system of equations, a is a constant. The graphs intersect at exactly one point, (x, y). What is the value of x?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\u22128"
+      },
+      {
+        "id": "B",
+        "text": "\u22126"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Setting equal: 2x^2-24x+(64-a)=0. One intersection point means discriminant=0, giving a=-8. The x-coordinate of the single solution is -(-24)/(2*2) = 6.",
+    "source": "PT4 M1 Q24",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "-8 is actually the value of the constant a (found by setting the discriminant to zero), not the x-coordinate of the intersection point \u2014 this confuses the two different unknowns being solved for.",
+      "B": "-6 has the correct magnitude but wrong sign \u2014 the x-coordinate of the single intersection point is x=24/4=6 (positive), based on the vertex formula for the resulting quadratic.",
+      "D": "8 doesn't match the calculation \u2014 using the vertex formula -b/(2a) on 2x^2-24x+(64-a)=0 gives x=24/(2\u00d72)=6, not 8."
+    }
+  },
+  {
+    "id": "math-m1-25",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "An isosceles right triangle has a hypotenuse of length 58 inches. What is the perimeter, in inches, of this triangle?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "29*sqrt(2)"
+      },
+      {
+        "id": "B",
+        "text": "58*sqrt(2)"
+      },
+      {
+        "id": "C",
+        "text": "58 + 58*sqrt(2)"
+      },
+      {
+        "id": "D",
+        "text": "58 + 116*sqrt(2)"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Each leg = 58/sqrt(2) = 29*sqrt(2). Perimeter = 58 + 2(29*sqrt(2)) = 58 + 58*sqrt(2).",
+    "source": "PT4 M1 Q25",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "29*sqrt(2) is only the length of ONE leg, not the full perimeter, which needs the hypotenuse (58) plus both legs (each 29sqrt(2)) added together.",
+      "B": "58*sqrt(2) omits the hypotenuse length (58) entirely from the perimeter \u2014 the perimeter needs all three sides: the hypotenuse plus both legs.",
+      "D": "58+116*sqrt(2) doubles the leg contribution incorrectly \u2014 it should be 58 (hypotenuse) plus 2\u00d729sqrt(2)=58sqrt(2) (both legs), not 116sqrt(2)."
+    }
+  },
+  {
+    "id": "math-m1-26",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "In the xy-plane, a parabola has vertex (9, \u221214) and intersects the x-axis at two points. If the equation is y = ax^2 + bx + c, which of the following could be the value of a + b + c?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\u221223"
+      },
+      {
+        "id": "B",
+        "text": "\u221219"
+      },
+      {
+        "id": "C",
+        "text": "\u221214"
+      },
+      {
+        "id": "D",
+        "text": "\u221212"
+      }
+    ],
+    "correct": "D",
+    "explanation": "a+b+c = f(1) using vertex form y=a(x-9)^2-14: a(1-9)^2-14 = 64a-14. For two x-intercepts, a>0, so a+b+c > -14. Only -12 satisfies this (with a=1/32).",
+    "source": "PT4 M1 Q26",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "-23 is less than -14, but since the parabola must open upward (a>0) to intersect the x-axis at two points from a vertex below the axis, a+b+c=64a-14 must be GREATER than -14, ruling out any value below -14.",
+      "B": "-19 is also less than -14, which isn't possible given that a>0 is required for the parabola to have two x-intercepts with this vertex \u2014 the formula 64a-14 approaches but never goes below -14.",
+      "C": "-14 is the limiting value as a approaches 0, but a must be strictly positive (not zero) for the parabola to open upward and have two real x-intercepts, so this exact value isn't achievable."
+    }
+  },
+  {
+    "id": "math-m1-27",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Function f is defined by f(x) = \u2212a^x + b, where a and b are constants. In the xy-plane, the graph of y = f(x) \u2212 15 has a y-intercept at (0, \u221299/7). The product of a and b is 65/7. What is the value of a?",
+    "choices": null,
+    "correct": "5",
+    "explanation": "At x=0: -a^0+b-15 = -99/7 -> -1+b-15=-99/7 -> b = 16-99/7 = 13/7. Since ab=65/7, a = (65/7)/(13/7) = 5.",
+    "source": "PT4 M1 Q27",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-01",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "The line graph shows the estimated number of chipmunks in a state park on April 1 of each year from 1989 to 1999, with a clear peak around 1994. Based on the line graph, in which year was the estimated number of chipmunks in the state park the greatest?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "1989"
+      },
+      {
+        "id": "B",
+        "text": "1994"
+      },
+      {
+        "id": "C",
+        "text": "1995"
+      },
+      {
+        "id": "D",
+        "text": "1998"
+      }
+    ],
+    "correct": "B",
+    "explanation": "The line graph shows its highest point (peak) in 1994.",
+    "source": "PT4 M2 Q1",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "1989 is near the start of the graph where the count is low (around 40), not at the peak.",
+      "C": "1995 shows a dip immediately after the 1994 peak, not the highest point itself.",
+      "D": "1998 is a later point on the graph with a lower value than the 1994 peak."
+    }
+  },
+  {
+    "id": "math-m2-02",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "A fish swam a distance of 5,104 yards. How far did the fish swim, in miles? (1 mile = 1,760 yards)",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0.3"
+      },
+      {
+        "id": "B",
+        "text": "2.9"
+      },
+      {
+        "id": "C",
+        "text": "3,344"
+      },
+      {
+        "id": "D",
+        "text": "6,864"
+      }
+    ],
+    "correct": "B",
+    "explanation": "5,104 / 1,760 = 2.9 miles.",
+    "source": "PT4 M2 Q2",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "0.3 is far too small \u2014 this could come from a decimal placement error, since 5104/1760 is not close to 0.3.",
+      "C": "3,344 comes from multiplying 5,104 by a mile-conversion-like factor incorrectly rather than dividing 5,104 by 1,760.",
+      "D": "6,864 is roughly 5,104+1,760, suggesting an addition was performed instead of the required division to convert yards to miles."
+    }
+  },
+  {
+    "id": "math-m2-03",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "Which expression is equivalent to 12x^3 \u2212 5x^3?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "7x^6"
+      },
+      {
+        "id": "B",
+        "text": "17x^3"
+      },
+      {
+        "id": "C",
+        "text": "7x^3"
+      },
+      {
+        "id": "D",
+        "text": "17x^6"
+      }
+    ],
+    "correct": "C",
+    "explanation": "12x^3 - 5x^3 = 7x^3 (like terms, subtract coefficients, keep exponent).",
+    "source": "PT4 M2 Q3",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "7x^6 incorrectly adds the exponents (3+3=6) as if multiplying the terms, but subtracting like terms keeps the exponent the same (x^3), only the coefficients change.",
+      "B": "17x^3 incorrectly adds the coefficients (12+5=17) instead of subtracting them (12-5=7) \u2014 the terms are being subtracted, not added.",
+      "D": "17x^6 combines both errors \u2014 adding the coefficients (12+5=17) AND adding the exponents (3+3=6) instead of correctly subtracting the coefficients and keeping the exponent unchanged."
+    }
+  },
+  {
+    "id": "math-m2-04",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "x + y = 18\n5y = x\nWhat is the solution (x, y) to the given system of equations?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "(15, 3)"
+      },
+      {
+        "id": "B",
+        "text": "(16, 2)"
+      },
+      {
+        "id": "C",
+        "text": "(17, 1)"
+      },
+      {
+        "id": "D",
+        "text": "(18, 0)"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Substituting x=5y into x+y=18: 5y+y=18 -> 6y=18 -> y=3, x=15.",
+    "source": "PT4 M2 Q4",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "(16,2) satisfies x+y=18 (16+2=18) but fails the second equation: 5(2)=10, not 16, so this pair doesn't satisfy 5y=x.",
+      "C": "(17,1) satisfies x+y=18 (17+1=18) but fails 5y=x: 5(1)=5, not 17.",
+      "D": "(18,0) satisfies x+y=18 (18+0=18) but fails 5y=x: 5(0)=0, not 18."
+    }
+  },
+  {
+    "id": "math-m2-05",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "The point (8, 2) in the xy-plane is a solution to which of the following systems of inequalities?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "x > 0, y > 0"
+      },
+      {
+        "id": "B",
+        "text": "x > 0, y < 0"
+      },
+      {
+        "id": "C",
+        "text": "x < 0, y > 0"
+      },
+      {
+        "id": "D",
+        "text": "x < 0, y < 0"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Both 8 and 2 are positive, so x>0 and y>0.",
+    "source": "PT4 M2 Q5",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This requires y<0, but the point's y-coordinate is 2, which is positive, not negative.",
+      "C": "This requires x<0, but the point's x-coordinate is 8, which is positive, not negative.",
+      "D": "This requires both x<0 and y<0, but both coordinates of the point (8 and 2) are positive."
+    }
+  },
+  {
+    "id": "math-m2-06",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "|x \u2212 5| = 10. What is one possible solution to the given equation?",
+    "choices": null,
+    "correct": "15",
+    "explanation": "x-5=10 gives x=15, or x-5=-10 gives x=-5. Either 15 or -5 is a valid answer.",
+    "source": "PT4 M2 Q6",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-07",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "f(x) = 7x + 1. The function gives the total number of people on a company retreat with x managers. What is the total number of people on a company retreat with 7 managers?",
+    "choices": null,
+    "correct": "50",
+    "explanation": "f(7) = 7(7)+1 = 49+1 = 50.",
+    "source": "PT4 M2 Q7",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-08",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "h(x) = x^2 \u2212 3. Which table gives three values of x and their corresponding values of h(x)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "x:1,2,3 h(x):4,5,6"
+      },
+      {
+        "id": "B",
+        "text": "x:1,2,3 h(x):-2,1,6"
+      },
+      {
+        "id": "C",
+        "text": "x:1,2,3 h(x):-1,1,3"
+      },
+      {
+        "id": "D",
+        "text": "x:1,2,3 h(x):-2,1,3"
+      }
+    ],
+    "correct": "B",
+    "explanation": "h(1)=1-3=-2, h(2)=4-3=1, h(3)=9-3=6, matching choice B.",
+    "source": "PT4 M2 Q8",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This table (4,5,6) matches the pattern x+3, not x^2-3 \u2014 using the wrong operation (addition instead of squaring and subtracting).",
+      "C": "This table (-1,1,3) matches the pattern 2x-3, not x^2-3 \u2014 this uses a linear relationship instead of correctly squaring x first.",
+      "D": "This table has the first two values right (-2, 1) but the third value (3) is wrong \u2014 h(3) should be 3^2-3=6, not 3."
+    }
+  },
+  {
+    "id": "math-m2-09",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "The function f is defined by f(x) = 270(0.1)^x. What is the value of f(0)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "27"
+      },
+      {
+        "id": "D",
+        "text": "270"
+      }
+    ],
+    "correct": "D",
+    "explanation": "f(0) = 270*(0.1)^0 = 270*1 = 270.",
+    "source": "PT4 M2 Q9",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "0 would be correct if the base were 0, but 270\u00d7(0.1)^0 = 270\u00d71 = 270, since any nonzero number raised to the power 0 equals 1, not 0.",
+      "B": "1 is the value of (0.1)^0 alone, but this forgets to multiply that result by the 270 coefficient in front.",
+      "C": "27 would result from 270\u00d70.1^1 (plugging in x=1 instead of x=0) rather than correctly evaluating at x=0."
+    }
+  },
+  {
+    "id": "math-m2-10",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "To estimate the proportion of a population that has a certain characteristic, a random sample was selected. The estimated proportion is 0.49, with a margin of error of 0.04. Which is the most appropriate conclusion?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "It is plausible that the proportion is between 0.45 and 0.53."
+      },
+      {
+        "id": "B",
+        "text": "It is plausible that the proportion is less than 0.45."
+      },
+      {
+        "id": "C",
+        "text": "The proportion is exactly 0.49."
+      },
+      {
+        "id": "D",
+        "text": "It is plausible that the proportion is greater than 0.53."
+      }
+    ],
+    "correct": "A",
+    "explanation": "0.49 \u00b1 0.04 gives a plausible range of 0.45 to 0.53.",
+    "source": "PT4 M2 Q10",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "This falls entirely within the plausible range (0.45 to 0.53) established by the margin of error, so claiming the proportion is LESS than the low end of that range isn't a reasonable conclusion from the given estimate.",
+      "C": "The proportion isn't known exactly \u2014 it's an estimate with an associated margin of error, meaning the true population proportion could plausibly be anywhere in the range 0.45 to 0.53, not pinned down to exactly 0.49.",
+      "D": "This claims the proportion is above the high end of the plausible range (0.53), which isn't supported \u2014 the margin of error suggests the true value plausibly falls within, not above, the 0.45-0.53 range."
+    }
+  },
+  {
+    "id": "math-m2-11",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A moving truck can tow a trailer if the combined weight of the trailer and the boxes it contains is no more than 4,600 pounds. What is the maximum number of boxes this truck can tow in a trailer with a weight of 500 pounds if each box weighs 120 pounds?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "34"
+      },
+      {
+        "id": "B",
+        "text": "35"
+      },
+      {
+        "id": "C",
+        "text": "38"
+      },
+      {
+        "id": "D",
+        "text": "39"
+      }
+    ],
+    "correct": "A",
+    "explanation": "4600-500=4100 pounds available for boxes. 4100/120 \u2248 34.17, so the maximum whole number of boxes is 34.",
+    "source": "PT4 M2 Q11",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "35 boxes would weigh 500+35(120)=4,700 pounds, which exceeds the 4,600-pound limit \u2014 this rounds 34.17 up instead of down, which isn't valid since a fraction of a box can't be towed.",
+      "C": "38 boxes would weigh far more than the 4,600-pound limit \u2014 this doesn't correctly account for the trailer's own 500-pound weight before adding box weight.",
+      "D": "39 boxes also greatly exceeds the weight limit \u2014 like C, this likely comes from forgetting to subtract the trailer's own weight before dividing by the box weight."
+    }
+  },
+  {
+    "id": "math-m2-12",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "\u22124x^2 \u2212 7x = \u221236. What is the positive solution to the given equation?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "7/4"
+      },
+      {
+        "id": "B",
+        "text": "9/4"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "7"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Rearranged: 4x^2+7x-36=0. Using the quadratic formula, discriminant=49+576=625, sqrt=25. x=(-7+25)/8=9/4 (positive solution).",
+    "source": "PT4 M2 Q12",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "7/4 is not a solution to the equation \u2014 plugging it in doesn't satisfy -4x^2-7x=-36, unlike the correct root 9/4 found using the quadratic formula.",
+      "C": "4 doesn't satisfy the equation either: plugging in x=4 gives 4(16)+7(4)-36=56, not 0, so it isn't a root of the rearranged equation.",
+      "D": "7 also fails to satisfy the equation when substituted in \u2014 it's not among the two actual roots (9/4 and -4) found by the quadratic formula."
+    }
+  },
+  {
+    "id": "math-m2-13",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "The table summarizes the distribution of color and shape for 100 tiles: Square(Red 10, Blue 20, Yellow 25, Total 55), Pentagon(Red 20, Blue 10, Yellow 15, Total 45), Total(Red 30, Blue 30, Yellow 40, Total 100). If one tile is selected at random, what is the probability of selecting a red tile? (Express as decimal or fraction.)",
+    "choices": null,
+    "correct": "0.3",
+    "explanation": "30 red tiles out of 100 total = 30/100 = 0.3.",
+    "source": "PT4 M2 Q13",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-14",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 1,
+    "passage": null,
+    "stem": "f(x) = 2x + 3. For the given function f, the graph of y = f(x) in the xy-plane is parallel to line j. What is the slope of line j?",
+    "choices": null,
+    "correct": "2",
+    "explanation": "Parallel lines have equal slopes; f(x)=2x+3 has slope 2, so line j also has slope 2.",
+    "source": "PT4 M2 Q14",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-15",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A proposal for a new library was included on an election ballot. A radio show stated that 3 times as many people voted in favor as against. A social media post reported 15,000 more people voted in favor than against. How many people voted against the proposal?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "7,500"
+      },
+      {
+        "id": "B",
+        "text": "15,000"
+      },
+      {
+        "id": "C",
+        "text": "22,500"
+      },
+      {
+        "id": "D",
+        "text": "45,000"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Let x = against votes. For votes = 3x. 3x = x + 15000 -> 2x = 15000 -> x = 7,500.",
+    "source": "PT4 M2 Q15",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "15,000 is the DIFFERENCE between votes for and against, not the number of votes against \u2014 this confuses the given difference with the actual against-vote count being solved for.",
+      "C": "22,500 comes from a miscalculation \u2014 solving 3x=x+15000 correctly gives x=7,500, not 22,500.",
+      "D": "45,000 would be three times 15,000, but this doesn't correctly solve the system \u2014 it likely comes from multiplying the difference by 3 rather than properly setting up and solving the equation."
+    }
+  },
+  {
+    "id": "math-m2-16",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Lines m and n are parallel, cut by transversal t. Angle x (on line m) = 6k+13, angle y (adjacent to x, on line m) = 8k\u221229, angle z is on line n. If x and y are vertical/equal angles at the line m intersection, what is the value of z (co-interior with x)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "21"
+      },
+      {
+        "id": "C",
+        "text": "41"
+      },
+      {
+        "id": "D",
+        "text": "139"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Setting x=y (equal angle relationship): 6k+13=8k-29 -> k=21, so x=y=139. Since z is co-interior (supplementary) with x: z = 180-139 = 41.",
+    "source": "PT4 M2 Q16",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "3 doesn't match any meaningful value from the setup \u2014 solving 6k+13=8k-29 gives k=21, not a value that leads to z=3.",
+      "B": "21 is the value of k itself (found by solving 6k+13=8k-29), not the value of angle z \u2014 this mistakes an intermediate variable for the final answer being asked for.",
+      "D": "139 is the value of angle x (and y, since they're equal): 6(21)+13=139 \u2014 this is an intermediate angle value, not z, which is found by subtracting from 180\u00b0 (180-139=41)."
+    }
+  },
+  {
+    "id": "math-m2-17",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "\u22123x + 21px = 84. In the given equation, p is a constant. The equation has no solution. What is the value of p?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1/7"
+      },
+      {
+        "id": "C",
+        "text": "4/3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "correct": "B",
+    "explanation": "x(-3+21p)=84 has no solution when the coefficient of x is zero: -3+21p=0 -> p=3/21=1/7.",
+    "source": "PT4 M2 Q17",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "0 would make the equation -3x=84, which does have a solution (x=-28), so this doesn't create the \"no solution\" case the question requires.",
+      "C": "4/3 doesn't make the coefficient of x equal to zero \u2014 plugging in p=4/3 gives a nonzero coefficient, meaning the equation would still have a solution.",
+      "D": "4 also doesn't zero out the x coefficient \u2014 the equation would still have a valid solution for x, not the no-solution case required."
+    }
+  },
+  {
+    "id": "math-m2-18",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "f(x) = (x \u2212 10)(x + 13). The function f is defined by the given equation. For what value of x does f(x) reach its minimum?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "\u2212130"
+      },
+      {
+        "id": "B",
+        "text": "\u221213"
+      },
+      {
+        "id": "C",
+        "text": "\u221223/2"
+      },
+      {
+        "id": "D",
+        "text": "\u22123/2"
+      }
+    ],
+    "correct": "D",
+    "explanation": "The minimum of a parabola occurs at the average of its roots: (10 + (-13))/2 = -3/2.",
+    "source": "PT4 M2 Q18",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "-130 is the product of the two roots (10 \u00d7 -13 = -130), not the x-value at the vertex \u2014 the vertex x-coordinate is the AVERAGE of the roots, not their product.",
+      "B": "-13 is one of the two roots of the function (where f(x)=0), but the vertex (minimum point) occurs at the midpoint between the two roots, not at either root itself.",
+      "C": "-23/2 comes from incorrectly averaging -10 and -13 instead of the correct roots 10 and -13 \u2014 a sign error on one of the roots before averaging."
+    }
+  },
+  {
+    "id": "math-m2-19",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "The function f(x) = (1/9)(x \u2212 7)^2 + 3 gives a metal ball's height above the ground f(x), in inches, x seconds after it started moving on a track, where 0 <= x <= 10. Which is the best interpretation of the vertex of the graph of y = f(x)?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "The metal ball's minimum height was 3 inches above the ground."
+      },
+      {
+        "id": "B",
+        "text": "The metal ball's minimum height was 7 inches above the ground."
+      },
+      {
+        "id": "C",
+        "text": "The metal ball's height was 3 inches above the ground when it started moving."
+      },
+      {
+        "id": "D",
+        "text": "The metal ball's height was 7 inches above the ground when it started moving."
+      }
+    ],
+    "correct": "A",
+    "explanation": "In vertex form (x-7)^2+3, the vertex is at (7,3), meaning the minimum height (3 inches) occurs at x=7 seconds \u2014 not at the start.",
+    "source": "PT4 M2 Q19",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "7 inches confuses the x-coordinate of the vertex (7 seconds) with the height value \u2014 the height at the vertex is 3 inches, not 7.",
+      "C": "This confuses the vertex (minimum point, occurring at x=7 seconds) with the starting point (x=0) \u2014 the minimum height doesn't occur when the ball starts moving.",
+      "D": "This makes the same timing error as C (confusing the vertex with the start) and also uses the wrong height value (7, which is actually the x-coordinate, not a height)."
+    }
+  },
+  {
+    "id": "math-m2-20",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "In triangle JKL, cos(K) = 24/51 and angle J is a right angle. What is the value of cos(L)?",
+    "choices": null,
+    "correct": "45/51",
+    "explanation": "Since J is the right angle, K and L are complementary, so cos(L) = sin(K). Using the Pythagorean identity with cos(K)=24/51, sin(K) = sqrt(1-(24/51)^2) = 45/51.",
+    "source": "PT4 M2 Q20",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-21",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "\u2212x^2 + bx \u2212 676 = 0. In the given equation, b is a positive integer. The equation has no real solution. What is the greatest possible value of b?",
+    "choices": null,
+    "correct": "51",
+    "explanation": "Rewritten: x^2-bx+676=0. No real solution requires discriminant<0: b^2-4(676)<0 -> b^2<2704 -> b<52. The greatest integer is 51.",
+    "source": "PT4 M2 Q21",
+    "generated": false,
+    "wrong_explanations": null
+  },
+  {
+    "id": "math-m2-22",
+    "section": "math",
+    "domain": "algebra",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "A line graphed passes through approximately (0,4) and (8,2). If a new graph of three linear equations is created using this system and the equation x + 4y = \u221216, how many solutions (x, y) will the resulting system of three equations have?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Zero"
+      },
+      {
+        "id": "B",
+        "text": "Exactly one"
+      },
+      {
+        "id": "C",
+        "text": "Exactly two"
+      },
+      {
+        "id": "D",
+        "text": "Infinitely many"
+      }
+    ],
+    "correct": "A",
+    "explanation": "The graphed line has the same slope/left-side coefficients as x+4y=-16 but a different constant (parallel lines), so the three equations together have zero common solutions.",
+    "source": "PT4 M2 Q22",
+    "generated": false,
+    "wrong_explanations": {
+      "B": "\"Exactly one\" would be true if the lines had different slopes, but the graphed line and x+4y=-16 share the same slope (both have the form x+4y=constant), making them parallel with no intersection.",
+      "C": "\"Exactly two\" isn't possible for a system of straight lines \u2014 two distinct lines can intersect at most once, or be parallel (no intersection) or identical (infinite intersections), never exactly twice.",
+      "D": "\"Infinitely many\" would mean the lines are identical, but the graphed line and x+4y=-16 have different constant terms (different y-intercepts), so they are distinct parallel lines, not the same line."
+    }
+  },
+  {
+    "id": "math-m2-23",
+    "section": "math",
+    "domain": "advanced_math",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "f(x) = 5,470(0.64)^(x/12). The function f gives the value, in dollars, of a certain piece of equipment after x months of use. If the value decreases each year by p% of its value the preceding year, what is the value of p?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "36"
+      },
+      {
+        "id": "D",
+        "text": "64"
+      }
+    ],
+    "correct": "C",
+    "explanation": "At x=12 (one year), the decay factor is 0.64, meaning the value becomes 64% of the previous year's value \u2014 a decrease of 36%, so p=36.",
+    "source": "PT4 M2 Q23",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "4 doesn't correctly represent the yearly percent decrease \u2014 this may come from misreading the exponent's denominator (12, for months) as the answer itself.",
+      "B": "5 also doesn't match the calculation \u2014 the decay factor per year is 0.64, meaning value decreases by 36%, not a value connected to 5.",
+      "D": "64 is the percentage of value REMAINING each year (since the decay factor is 0.64 = 64%), not the percentage DECREASE \u2014 the question asks for the decrease, which is 100-64=36%."
+    }
+  },
+  {
+    "id": "math-m2-24",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "The dot plot represents 15 values in data set A (clustered between 22-26). Data set B is created by adding 56 to each value in data set A. Which correctly compares the medians and ranges of data sets A and B?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "Median of B equal to A, range of B equal to A."
+      },
+      {
+        "id": "B",
+        "text": "Median of B equal to A, range of B greater than A."
+      },
+      {
+        "id": "C",
+        "text": "Median of B greater than A, range of B equal to A."
+      },
+      {
+        "id": "D",
+        "text": "Median of B greater than A, range of B greater than A."
+      }
+    ],
+    "correct": "C",
+    "explanation": "Adding a constant to every value shifts the median up by that constant (so B's median is greater), but does not change the spread/range (so ranges are equal).",
+    "source": "PT4 M2 Q24",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "The median does NOT stay equal \u2014 adding 56 to every value in the data set shifts the median up by 56 as well, so the median of B is greater, not equal to A's.",
+      "B": "The median comparison here is wrong (it's not equal, it's greater as explained above), and while the range assessment (\"equal\") would be correct if the median part were fixed, this combination is inconsistent.",
+      "D": "The range does NOT increase \u2014 adding the same constant (56) to every value shifts the whole data set but doesn't change the spread between the highest and lowest values, so the range stays equal, not greater."
+    }
+  },
+  {
+    "id": "math-m2-25",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "The equation x^2 + (y \u2212 1)^2 = 49 represents circle A. Circle B is obtained by shifting circle A down 2 units in the xy-plane. Which equation represents circle B?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "(x \u2212 2)^2 + (y \u2212 1)^2 = 49"
+      },
+      {
+        "id": "B",
+        "text": "x^2 + (y \u2212 3)^2 = 49"
+      },
+      {
+        "id": "C",
+        "text": "(x + 2)^2 + (y \u2212 1)^2 = 49"
+      },
+      {
+        "id": "D",
+        "text": "x^2 + (y + 1)^2 = 49"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Circle A's center is (0,1). Shifting down 2 gives center (0,-1), so the equation becomes x^2+(y+1)^2=49.",
+    "source": "PT4 M2 Q25",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "This shifts the circle horizontally (by changing x to x-2) in addition to keeping the wrong vertical shift \u2014 but the problem only asks for a downward (vertical) shift, not a horizontal one.",
+      "B": "This shifts the center from (0,1) to (0,3), which is a shift UP by 2 units, not down \u2014 the sign of the shift is reversed from what's needed.",
+      "C": "This shifts the circle horizontally instead of vertically, and doesn't address the required downward shift specified in the problem at all."
+    }
+  },
+  {
+    "id": "math-m2-26",
+    "section": "math",
+    "domain": "geometry_and_trigonometry",
+    "difficulty": 3,
+    "passage": null,
+    "stem": "Two identical rectangular prisms each have height 90cm and a square base with surface area K cm^2 each. If glued together along a square base, the resulting prism has surface area (92/47)K cm^2. What is the side length, in cm, of each square base?",
+    "choices": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "16"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Setting up the surface area ratio equation and solving: 47(2s^2+720s) = 92(2s^2+360s), which simplifies to 720s = 90s^2, giving s = 8.",
+    "source": "PT4 M2 Q26",
+    "generated": false,
+    "wrong_explanations": {
+      "A": "4 doesn't satisfy the surface area ratio equation \u2014 plugging s=4 into the relationship between the combined and individual surface areas doesn't produce the required 92/47 ratio.",
+      "C": "9 also fails to satisfy the equation set up from the given surface area ratio \u2014 solving 720s=90s^2 correctly yields s=8, not 9.",
+      "D": "16 is double the correct answer \u2014 this might come from a factor-of-2 error somewhere in setting up or simplifying the surface area equation."
+    }
+  },
+  {
+    "id": "math-m2-27",
+    "section": "math",
+    "domain": "problem_solving_and_data_analysis",
+    "difficulty": 2,
+    "passage": null,
+    "stem": "210 is p% greater than 30. What is the value of p?",
+    "choices": null,
+    "correct": "600",
+    "explanation": "210 = 30(1+p/100) -> 7 = 1+p/100 -> p/100 = 6 -> p = 600.",
+    "source": "PT4 M2 Q27",
+    "generated": false,
+    "wrong_explanations": null
+  }
+]
