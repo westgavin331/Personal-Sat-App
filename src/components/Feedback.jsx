@@ -1,3 +1,4 @@
+import MathText from './MathText.jsx'
 import ParagraphText from './ParagraphText.jsx'
 
 /**
@@ -79,7 +80,9 @@ export default function Feedback({
                   <span className="whynot__label">Why not {row.id}</span>
                   {row.wasPicked && <span className="whynot__tag">Your answer</span>}
                 </span>
-                <span className="whynot__text">{row.text}</span>
+                <span className="whynot__text">
+                  <MathText text={row.text} />
+                </span>
               </li>
             ))}
           </ul>

@@ -16,18 +16,25 @@ export function questionById(id) {
   return BANK.find((q) => q.id === id) ?? null
 }
 
-export function selectQuestion({ section, domain, tier, seenIds, avoidId }, rng) {
-  return selectFromPool({ pool: poolFor(section, domain), tier, seenIds, avoidId }, rng)
-}
-
-export function pickDomain({ section, domains, outcomesByDomain, previousDomain }, rng) {
-  return chooseDomain(
-    {
-      domains,
-      outcomesByDomain,
-      previousDomain,
-      hasQuestions: (domain) => poolFor(section, domain).length > 0,
-    },
+export function selectQuestion({ section, domain, tier, seenIds, avoidId, allowedTiers }, rng) {
+  return selectFromPool(
+    { pool: poolFor(section, domain), tier, seenIds, avoidId, allowedTiers },
     rng,
   )
+}
+
+export function pickDomain(
+  { section, domains, outcomesByDomain, previousDomain, allowedTiers },
+  rng,
+) {
+  // A domain only counts as available if it has questions at the difficulty
+  // levels in play. Math has no hard Problem-Solving questions, for instance,
+  // so a hard-only session must skip that domain rather than draw a blank.
+  const hasQuestions = (domain) =>
+    poolFor(section, domain).some(
+      (question) =>
+        !allowedTiers?.length || allowedTiers.includes(question.difficulty),
+    )
+
+  return chooseDomain({ domains, outcomesByDomain, previousDomain, hasQuestions }, rng)
 }

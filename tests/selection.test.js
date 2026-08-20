@@ -128,22 +128,32 @@ test('every section/domain in the spec has questions in the bank', () => {
   }
 })
 
-test('domains with no tier-1 questions still serve a first question at tier 1', () => {
-  // The case the spec warned about: these two domains have zero tier-1
-  // questions, yet every domain starts at tier 1.
-  for (const [section, domain] of [
-    ['reading_writing', 'craft_and_structure'],
-    ['math', 'geometry_and_trigonometry'],
-  ]) {
-    assert.equal(
-      poolFor(section, domain).filter((x) => x.difficulty === 1).length,
-      0,
-      `${domain} unexpectedly has tier-1 questions; this test is now moot`,
-    )
-    const result = selectFromPool({ pool: poolFor(section, domain), tier: 1, seenIds: [] })
-    assert.ok(result.question, `${domain} served nothing on the first question`)
-    assert.equal(result.lapReset, false, 'a tier gap must not be treated as a lap')
-    assert.equal(result.tierUsed, 2)
+test('every domain serves a question at every tier, tier gaps included', () => {
+  // Discovers gaps from the data rather than naming domains: which domains are
+  // missing which tiers changes whenever the bank is added to, but the rule
+  // does not — a missing tier must fall back, never come up empty.
+  for (const sectionId of SECTION_IDS) {
+    for (const domain of SECTIONS[sectionId].domains) {
+      const pool = poolFor(sectionId, domain)
+
+      for (const tier of [1, 2, 3]) {
+        const result = selectFromPool({ pool, tier, seenIds: [] })
+        const label = `${sectionId}/${domain} at tier ${tier}`
+
+        assert.ok(result.question, `${label} served nothing`)
+        assert.equal(result.lapReset, false, `${label} treated a tier gap as a lap`)
+
+        if (pool.some((q) => q.difficulty === tier)) {
+          assert.equal(result.tierUsed, tier, `${label} should serve its own tier`)
+        } else {
+          assert.notEqual(result.tierUsed, tier, `${label} should fall back to a neighbour`)
+          assert.ok(
+            Math.abs(result.tierUsed - tier) <= 2,
+            `${label} fell back to an impossible tier`,
+          )
+        }
+      }
+    }
   }
 })
 

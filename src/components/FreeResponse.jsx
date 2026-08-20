@@ -1,3 +1,5 @@
+import MathText from './MathText.jsx'
+
 // Student-produced response entry (questions where `choices` is null).
 
 export default function FreeResponse({ value, submitted, isCorrect, correctAnswer, onChange, onSubmit }) {
@@ -25,7 +27,7 @@ export default function FreeResponse({ value, submitted, isCorrect, correctAnswe
       </label>
       {submitted && !isCorrect ? (
         <p className="freeresponse__hint">
-          Correct answer: <strong>{correctAnswer}</strong>
+          Correct answer: <strong><MathText text={correctAnswer} /></strong>
         </p>
       ) : (
         !submitted && (

@@ -1,7 +1,6 @@
-// Question navigator (spec section 4, "nice to have"): a read-only grid of the
-// current session. Questions are served one at a time and there is no going
-// back, so the cells are intentionally not clickable — this shows what has
-// happened, it does not navigate.
+// Question navigator: a grid of the current session. Cells are clickable now
+// that the session supports going back — clicking one reviews that answered
+// question, and the last cell returns to the live one.
 
 function cellState(item) {
   if (item.skipped) return { className: 'navcell--skipped', label: 'skipped' }
@@ -10,7 +9,7 @@ function cellState(item) {
     : { className: 'navcell--wrong', label: 'incorrect' }
 }
 
-export default function Navigator({ history, currentFlagged, onClose }) {
+export default function Navigator({ history, currentFlagged, viewIndex, onJump, onClose }) {
   const total = history.length + 1
   const answered = history.filter((item) => !item.skipped)
   const skipped = history.length - answered.length
@@ -29,20 +28,31 @@ export default function Navigator({ history, currentFlagged, onClose }) {
         {history.map((item, index) => {
           const state = cellState(item)
           return (
-            <div
+            <button
+              type="button"
               key={index}
-              className={`navcell ${state.className}`}
-              title={`Question ${index + 1}: ${state.label}`}
+              className={`navcell navcell--link ${state.className} ${
+                viewIndex === index ? 'navcell--viewing' : ''
+              }`}
+              title={`Question ${index + 1}: ${state.label} — click to review`}
+              onClick={() => onJump(index)}
             >
               {index + 1}
               {item.flagged && <span className="navcell__flag">🚩</span>}
-            </div>
+            </button>
           )
         })}
-        <div className="navcell navcell--current" title="Current question">
+        <button
+          type="button"
+          className={`navcell navcell--link navcell--current ${
+            viewIndex === null ? 'navcell--viewing' : ''
+          }`}
+          title="Current question"
+          onClick={() => onJump(null)}
+        >
           {total}
           {currentFlagged && <span className="navcell__flag">🚩</span>}
-        </div>
+        </button>
       </div>
 
       <div className="navigator__legend">

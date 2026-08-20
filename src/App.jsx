@@ -18,9 +18,13 @@ import { clearState, loadState, saveState } from './lib/storage.js'
 import {
   advance,
   beginSession,
+  canGoBack,
   historyForSummary,
+  isReviewing,
+  moveView,
   skipQuestion,
   submitAnswer,
+  viewQuestion,
 } from './lib/sessionFlow.js'
 
 const TOAST_MS = 6000
@@ -79,8 +83,8 @@ export default function App() {
   }, [])
 
   const startSession = useCallback(
-    (section) => {
-      applyTransition(beginSession({ state, section }))
+    (section, difficulties) => {
+      applyTransition(beginSession({ state, section, difficulties }))
       setView('question')
     },
     [state, applyTransition],
@@ -97,16 +101,36 @@ export default function App() {
   }, [state, session, applyTransition])
 
   const next = useCallback(() => {
-    if (!session?.submitted) return
+    if (!session) return
+    // While reviewing an earlier question, Next walks forward through the
+    // answered ones and lands back on the live question.
+    if (isReviewing(session)) {
+      setSession(moveView(session, 1))
+      return
+    }
+    if (!session.submitted) return
     applyTransition(advance({ state, session }))
   }, [state, session, applyTransition])
+
+  const back = useCallback(() => {
+    if (!session) return
+    setSession(moveView(session, -1))
+  }, [session])
+
+  const jumpTo = useCallback(
+    (index) => {
+      if (!session) return
+      setSession({ ...viewQuestion(session, index), navigatorOpen: false })
+    },
+    [session],
+  )
 
   const patchSession = useCallback((patch) => {
     setSession((prev) => (prev ? { ...prev, ...patch } : prev))
   }, [])
 
   const canSubmit = useMemo(() => {
-    if (!session || session.submitted) return false
+    if (!session || session.submitted || isReviewing(session)) return false
     if (session.current.question.choices) return session.response !== null
     return String(session.response ?? '').trim().length > 0
   }, [session])
@@ -119,6 +143,18 @@ export default function App() {
     const onKeyDown = (event) => {
       if (event.metaKey || event.ctrlKey || event.altKey) return
       const typing = event.target instanceof HTMLInputElement
+
+      if (!typing && event.key === 'ArrowLeft' && canGoBack(session)) {
+        event.preventDefault()
+        back()
+        return
+      }
+      if (!typing && event.key === 'ArrowRight' && isReviewing(session)) {
+        event.preventDefault()
+        next()
+        return
+      }
+      if (isReviewing(session)) return
 
       if (event.key === 'Enter') {
         if (session.submitted) {
@@ -143,7 +179,7 @@ export default function App() {
 
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [view, session, canSubmit, next, submit, patchSession])
+  }, [view, session, canSubmit, next, back, submit, patchSession])
 
   if (view === 'start') {
     return (
@@ -176,15 +212,41 @@ export default function App() {
 
   const { current, section } = session
   const targetSeconds = SECTIONS[section].targetSeconds
-  const questionNumber = session.history.length + 1
   const showCalculator = section === 'math'
+
+  // Either the live question or, when stepping back, a previously answered one
+  // shown read-only exactly as it was answered.
+  const reviewing = isReviewing(session)
+  const past = reviewing ? session.history[session.viewIndex] : null
+
+  const shown = past
+    ? {
+        question: past.question,
+        domain: past.domain,
+        response: past.response,
+        eliminated: past.eliminated ?? [],
+        flagged: past.flagged,
+        submitted: true,
+        result: past.result,
+      }
+    : {
+        question: current.question,
+        domain: current.domain,
+        response: session.response,
+        eliminated: session.eliminated,
+        flagged: session.flagged,
+        submitted: session.submitted,
+        result: session.result,
+      }
+
+  const questionNumber = reviewing ? session.viewIndex + 1 : session.history.length + 1
 
   return (
     <div className="app">
       <TopBar
         section={section}
-        domain={current.domain}
-        result={session.result}
+        domain={shown.domain}
+        result={shown.result}
         targetSeconds={targetSeconds}
         showCalculator={showCalculator}
         calculatorOpen={calculator.open}
@@ -218,14 +280,15 @@ export default function App() {
         )}
 
         <QuestionScreen
-          question={current.question}
+          question={shown.question}
           questionNumber={questionNumber}
-          response={session.response}
-          eliminated={session.eliminated}
-          flagged={session.flagged}
+          response={shown.response}
+          eliminated={shown.eliminated}
+          flagged={shown.flagged}
           eliminatorOn={session.eliminatorOn}
-          submitted={session.submitted}
-          result={session.result}
+          submitted={shown.submitted}
+          reviewing={reviewing}
+          result={shown.result}
           targetSeconds={targetSeconds}
           onSelect={(id) => patchSession({ response: id })}
           onFreeResponseChange={(value) => patchSession({ response: value })}
@@ -245,11 +308,16 @@ export default function App() {
       <BottomBar
         questionNumber={questionNumber}
         history={session.history}
-        flagged={session.flagged}
-        submitted={session.submitted}
+        flagged={shown.flagged}
+        submitted={shown.submitted}
         canSubmit={canSubmit}
         navigatorOpen={session.navigatorOpen}
+        viewIndex={session.viewIndex}
+        reviewing={reviewing}
+        canGoBack={canGoBack(session)}
         onToggleNavigator={() => patchSession({ navigatorOpen: !session.navigatorOpen })}
+        onJump={jumpTo}
+        onBack={back}
         onSubmit={submit}
         onSkip={skip}
         onNext={next}

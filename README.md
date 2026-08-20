@@ -4,6 +4,11 @@ A local, single-user SAT practice app. Pick a section, answer questions one at
 a time, and the difficulty adapts per content area based on how you do.
 Built to the spec in `sat-app-spec.md`.
 
+The bank holds 240 questions from two official College Board practice tests
+(132 Reading and Writing, 108 Math). `src/data/sat-practice-test-5-questions.json`
+is the raw second batch, kept for reference; the app reads only
+`src/data/questions.json`.
+
 ## Running it
 
 ```
@@ -38,7 +43,8 @@ seconds longer.
 
 ```
 src/
-  data/questions.json      the 120-question bank (given, unmodified)
+  data/questions.json      the 240-question bank (two official practice tests)
+    visualData.js          chart data shaping + diagram geometry (pure)
   lib/
     constants.js           sections, domains, pacing targets
     bank.js                the only module that reads questions.json
@@ -156,6 +162,72 @@ object key order.
 `npm run test:lib` includes integrity checks on this field: every
 multiple-choice question must explain exactly its wrong choices, never its
 correct one, and never with blank text.
+
+## Question visuals
+
+28 questions carry a `visual` field describing a figure, rendered above the stem
+by `src/components/visuals/QuestionVisual.jsx`, which dispatches on
+`visual.type`:
+
+| Type | Rendered with |
+|---|---|
+| `line_chart`, `bar_chart`, `scatter_chart`, `system_graph` | recharts |
+| `table` | a real `<table>` — more accurate and accessible than a chart |
+| `triangle_diagram`, `parallel_lines_diagram`, `dot_plot` | hand-written inline SVG |
+
+`dot_plot` is drawn by hand because recharts has no dot-plot primitive; faking
+one with a scatter chart would give the dots meaningless y positions, and
+counting the stack is the entire point of the figure.
+
+A question's text should never describe a figure it also displays. Once a
+visual exists, the prose duplicate is removed from the stem or passage, and a
+test asserts no bracketed figure description survives anywhere in the bank.
+
+Geometry figures are drawn **to scale from their given measurements**: the
+triangle derives its third side and its angle from `adjacent_to_x` and
+`hypotenuse`, so `cos(x) = adjacent / hypotenuse` holds in the picture, which is
+exactly what those questions test. Data shaping and geometry live in
+`src/lib/visualData.js` and are unit-tested; the components only draw.
+
+An unrecognised `visual.type` renders nothing rather than breaking the question,
+and a test asserts every type present in the bank has a renderer.
+
+### What is deliberately never rendered
+
+A visual may carry `note` and `answer_choice_series` fields. These are authoring
+metadata, and **most of the notes state the correct answer outright** ("…matching
+the correct answer of 4"). Rendering either would spoil the question, so
+`VisualFrame` shows neither, and tests assert that no note text reaches the page
+in any answer state.
+
+`visual.generated: true` means the figure was redrawn from a description of the
+original rather than taken from the official test. That is surfaced as a quiet
+"Reconstructed figure" marker — the fact is useful, the note behind it is not.
+
+### Testing limitation
+
+recharts 3 builds its chart in a client effect and renders **no SVG at all**
+during server rendering, so the four chart types cannot be verified by the test
+suite the way the rest of the UI is. Tests confirm those components mount, size
+their container and receive correctly shaped data; the drawn chart itself is
+only produced in a real browser. The table and both SVG diagrams are fully
+checked, because they are rendered directly rather than through recharts.
+
+## Maths notation
+
+Question text stores exponents as plain-text carets (`12x^3`). `src/lib/mathText.js`
+parses that into tokens and `MathText.jsx` renders them as real `<sup>`
+superscripts, wherever question text appears: stems, passages, answer choices,
+explanations and wrong-choice reasons.
+
+Four forms are recognised — `x^2`, `x^45` (digit runs), `a^x` (a single letter),
+`x^(1/5)` and `x^((6/4)t)` (parenthesised, including nested), and `x^2-24x`
+where only the digit is raised. A caret that fits none of them is left as
+literal text rather than guessed at. Tests assert that no raw caret survives
+rendering for any question in the bank.
+
+Note that other notation in the bank is still plain text — `sqrt80`, `<=` and
+similar are shown as written. Only exponents are converted.
 
 ## Progress data
 

@@ -12,10 +12,14 @@ import assert from 'node:assert/strict'
 import {
   advance,
   beginSession,
+  canGoBack,
   drawNext,
   historyForSummary,
+  isReviewing,
+  moveView,
   skipQuestion,
   submitAnswer,
+  viewQuestion,
 } from '../../src/lib/sessionFlow.js'
 import { emptyState } from '../../src/lib/storage.js'
 import { poolFor } from '../../src/lib/bank.js'
@@ -521,4 +525,189 @@ test('flags and eliminations reset on the next question', () => {
   assert.equal(advanced.session.response, null)
   assert.equal(advanced.session.eliminatorOn, true, 'the tool itself stays switched on')
   assert.equal(advanced.session.history[0].flagged, true, 'the flag is kept in history')
+})
+
+// --------------------------------------------------------------------------
+// selective difficulty
+// --------------------------------------------------------------------------
+
+test('a fixed-difficulty session serves only the chosen levels', () => {
+  const rng = seededRng(41)
+  const now = fakeClock()
+  let state = emptyState()
+  let started = beginSession({ state, section: 'math', difficulties: [1], rng, now })
+  state = started.state
+  let session = started.session
+
+  for (let i = 0; i < 30; i++) {
+    assert.equal(
+      session.current.question.difficulty,
+      1,
+      `served difficulty ${session.current.question.difficulty} in an easy-only session`,
+    )
+    const step = answerAndAdvance({ state, session, correct: i % 2 === 0, rng, now })
+    state = step.state
+    session = step.session
+  }
+})
+
+test('two chosen levels serve both and nothing else', () => {
+  const rng = seededRng(42)
+  const now = fakeClock()
+  let state = emptyState()
+  let started = beginSession({ state, section: 'reading_writing', difficulties: [1, 3], rng, now })
+  state = started.state
+  let session = started.session
+
+  const seenDifficulties = new Set()
+  for (let i = 0; i < 40; i++) {
+    seenDifficulties.add(session.current.question.difficulty)
+    assert.ok([1, 3].includes(session.current.question.difficulty))
+    const step = answerAndAdvance({ state, session, correct: true, rng, now })
+    state = step.state
+    session = step.session
+  }
+  assert.deepEqual([...seenDifficulties].sort(), [1, 3], 'both chosen levels should appear')
+})
+
+test('fixed difficulty leaves the adaptive tier untouched', () => {
+  const rng = seededRng(43)
+  const now = fakeClock()
+  let state = emptyState()
+  let started = beginSession({ state, section: 'math', difficulties: [3], rng, now })
+  state = started.state
+  let session = started.session
+
+  for (let i = 0; i < 8; i++) {
+    const step = answerAndAdvance({ state, session, correct: true, rng, now })
+    state = step.state
+    session = step.session
+  }
+
+  for (const domain of SECTIONS.math.domains) {
+    assert.equal(
+      state.progress.math[domain].tier,
+      1,
+      `${domain} tier drifted during fixed-difficulty practice`,
+    )
+  }
+  assert.equal(state.attempt_log.length, 8, 'attempts are still recorded')
+})
+
+test('adaptive remains the default when no difficulties are chosen', () => {
+  const rng = seededRng(44)
+  const now = fakeClock()
+  let state = emptyState()
+  let started = beginSession({ state, section: 'math', rng, now })
+  assert.equal(started.session.difficulties, null)
+
+  state = started.state
+  let session = started.session
+  const domain = session.current.domain
+  const step = answerAndAdvance({ state, session, correct: true, rng, now })
+  assert.equal(step.state.progress.math[domain].tier, 2, 'tier should still adapt')
+})
+
+// --------------------------------------------------------------------------
+// back navigation
+// --------------------------------------------------------------------------
+
+/** Answer `count` questions and return the resulting state + session. */
+function play(count, { section = 'math', seed = 50 } = {}) {
+  const rng = seededRng(seed)
+  const now = fakeClock()
+  let state = emptyState()
+  const started = beginSession({ state, section, rng, now })
+  state = started.state
+  let session = started.session
+
+  for (let i = 0; i < count; i++) {
+    const step = answerAndAdvance({ state, session, correct: i % 2 === 0, rng, now })
+    state = step.state
+    session = step.session
+  }
+  return { state, session }
+}
+
+test('a fresh session has nothing to go back to', () => {
+  const { session } = play(0)
+  assert.equal(canGoBack(session), false)
+  assert.equal(isReviewing(session), false)
+  assert.equal(session.viewIndex, null)
+})
+
+test('stepping back reaches the most recently answered question', () => {
+  const { session } = play(3)
+  assert.equal(canGoBack(session), true)
+
+  const back1 = moveView(session, -1)
+  assert.equal(back1.viewIndex, 2, 'first step back lands on the last answered question')
+  assert.equal(isReviewing(back1), true)
+
+  const back2 = moveView(back1, -1)
+  assert.equal(back2.viewIndex, 1)
+})
+
+test('stepping back stops at the first question', () => {
+  let session = play(3).session
+  for (let i = 0; i < 10; i++) session = moveView(session, -1)
+  assert.equal(session.viewIndex, 0)
+  assert.equal(canGoBack(session), false, 'no further back from the first question')
+})
+
+test('stepping forward returns to the live question', () => {
+  const { session } = play(2)
+  const back = moveView(moveView(session, -1), -1)
+  assert.equal(back.viewIndex, 0)
+
+  const forward1 = moveView(back, 1)
+  assert.equal(forward1.viewIndex, 1)
+
+  const forward2 = moveView(forward1, 1)
+  assert.equal(forward2.viewIndex, null, 'past the last answered question is the live one')
+  assert.equal(isReviewing(forward2), false)
+})
+
+test('a reviewed question carries everything needed to redisplay it', () => {
+  const { session } = play(2)
+  const past = session.history[0]
+  assert.ok(past.question, 'the question itself')
+  assert.ok(past.question.stem)
+  assert.ok(past.result, 'the graded result')
+  assert.equal(typeof past.correct, 'boolean')
+  assert.ok('response' in past, 'what was chosen')
+  assert.ok(Array.isArray(past.eliminated), 'what was crossed out')
+})
+
+test('jumping goes straight to a question and back to the live one', () => {
+  const { session } = play(4)
+  assert.equal(viewQuestion(session, 1).viewIndex, 1)
+  assert.equal(viewQuestion(session, 0).viewIndex, 0)
+  assert.equal(viewQuestion(session, null).viewIndex, null)
+  assert.equal(viewQuestion(session, 99).viewIndex, null, 'out of range returns to live')
+})
+
+test('going back does not disturb progress or the live question', () => {
+  const { state, session } = play(3)
+  const liveQuestionId = session.current.question.id
+  const logLength = state.attempt_log.length
+
+  const reviewing = moveView(moveView(session, -1), -1)
+  assert.equal(reviewing.current.question.id, liveQuestionId, 'live question is preserved')
+  assert.equal(reviewing.history.length, 3, 'history is unchanged')
+  assert.equal(state.attempt_log.length, logLength, 'no new attempts logged by browsing')
+})
+
+test('answering resumes correctly after reviewing', () => {
+  const rng = seededRng(60)
+  const now = fakeClock()
+  let { state, session } = play(2, { seed: 60 })
+
+  const reviewed = moveView(session, -1)
+  const backToLive = moveView(reviewed, 1)
+  assert.equal(backToLive.viewIndex, null)
+
+  const step = answerAndAdvance({ state, session: backToLive, correct: true, rng, now })
+  assert.equal(step.session.history.length, 3, 'the answer still lands in history')
+  assert.equal(step.session.viewIndex, null)
 })

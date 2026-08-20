@@ -1,4 +1,5 @@
 import ChoiceList from './ChoiceList.jsx'
+import QuestionVisual from './visuals/QuestionVisual.jsx'
 import Feedback from './Feedback.jsx'
 import FreeResponse from './FreeResponse.jsx'
 import ParagraphText from './ParagraphText.jsx'
@@ -18,6 +19,7 @@ export default function QuestionScreen({
   flagged,
   eliminatorOn,
   submitted,
+  reviewing = false,
   result,
   targetSeconds,
   onSelect,
@@ -37,6 +39,7 @@ export default function QuestionScreen({
           className={`tool ${flagged ? 'is-active' : ''}`}
           onClick={onToggleFlag}
           aria-pressed={flagged}
+          disabled={reviewing}
         >
           <span className="tool__icon">{flagged ? '🚩' : '⚐'}</span>
           Mark for Review
@@ -46,7 +49,7 @@ export default function QuestionScreen({
 
         <span className="qhead__meta">{TIER_LABELS[question.difficulty]}</span>
 
-        {question.choices && !submitted && (
+        {question.choices && !submitted && !reviewing && (
           <button
             type="button"
             className={`tool ${eliminatorOn ? 'is-active' : ''}`}
@@ -60,6 +63,14 @@ export default function QuestionScreen({
           </button>
         )}
       </div>
+
+      {reviewing && (
+        <p className="reviewnote">
+          Reviewing an answered question. Use Next to return to where you were.
+        </p>
+      )}
+
+      {question.visual && <QuestionVisual visual={question.visual} />}
 
       <ParagraphText className="stem" text={question.stem} />
 

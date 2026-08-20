@@ -7,14 +7,28 @@ export default function BottomBar({
   submitted,
   canSubmit,
   navigatorOpen,
+  viewIndex,
+  reviewing,
+  canGoBack,
   onToggleNavigator,
+  onJump,
+  onBack,
   onSubmit,
   onSkip,
   onNext,
 }) {
   return (
     <footer className="bottombar">
-      <div className="bottombar__label">Practice</div>
+      <div className="bottombar__label">
+        <button
+          type="button"
+          className="btn btn--ghost"
+          disabled={!canGoBack}
+          onClick={onBack}
+        >
+          Back
+        </button>
+      </div>
 
       <button
         type="button"
@@ -26,11 +40,21 @@ export default function BottomBar({
       </button>
 
       {navigatorOpen && (
-        <Navigator history={history} currentFlagged={flagged} onClose={onToggleNavigator} />
+        <Navigator
+          history={history}
+          currentFlagged={flagged}
+          viewIndex={viewIndex}
+          onJump={onJump}
+          onClose={onToggleNavigator}
+        />
       )}
 
       <div className="bottombar__right">
-        {submitted ? (
+        {reviewing ? (
+          <button type="button" className="btn btn--primary" onClick={onNext}>
+            Next
+          </button>
+        ) : submitted ? (
           <button type="button" className="btn btn--primary" onClick={onNext}>
             Next
           </button>

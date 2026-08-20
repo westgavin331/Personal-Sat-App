@@ -1,3 +1,5 @@
+import MathText from './MathText.jsx'
+
 /**
  * Bluebook-style lettered answer choices.
  *
@@ -47,7 +49,9 @@ export default function ChoiceList({
               onClick={() => onSelect(choice.id)}
             >
               <span className="choice__letter">{choice.id}</span>
-              <span className="choice__text">{choice.text}</span>
+              <span className="choice__text">
+                <MathText text={choice.text} />
+              </span>
               {tag && <span className="choice__tag">{tag}</span>}
             </button>
 

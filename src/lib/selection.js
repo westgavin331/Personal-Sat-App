@@ -58,12 +58,25 @@ export function tierSearchOrder(tier) {
  *    requested tier whenever the nearest-tier fallback kicks in.
  */
 export function selectFromPool(
-  { pool, tier, seenIds = [], avoidId = null },
+  { pool, tier, seenIds = [], avoidId = null, allowedTiers = null },
   rng = Math.random,
 ) {
   if (!pool || pool.length === 0) {
     return { question: null, lapReset: false, tierUsed: null }
   }
+
+  // Fixed-difficulty practice: narrow the pool before anything else, so the
+  // nearest-tier fallback and the lap reset both operate inside the chosen
+  // levels rather than escaping them.
+  const scoped =
+    allowedTiers && allowedTiers.length > 0
+      ? pool.filter((q) => allowedTiers.includes(q.difficulty))
+      : pool
+
+  if (scoped.length === 0) {
+    return { question: null, lapReset: false, tierUsed: null }
+  }
+  pool = scoped
 
   const seen = new Set(seenIds)
   let candidates = pool.filter((q) => !seen.has(q.id))
@@ -82,7 +95,12 @@ export function selectFromPool(
     if (withoutLast.length > 0) candidates = withoutLast
   }
 
-  for (const t of tierSearchOrder(tier)) {
+  const searchOrder =
+    allowedTiers && allowedTiers.length > 0
+      ? tierSearchOrder(tier).filter((t) => allowedTiers.includes(t))
+      : tierSearchOrder(tier)
+
+  for (const t of searchOrder) {
     const atTier = candidates.filter((q) => q.difficulty === t)
     if (atTier.length > 0) {
       return { question: randomOf(atTier, rng), lapReset, tierUsed: t }

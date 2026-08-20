@@ -13,6 +13,7 @@ import App from '../../src/App.jsx'
 import BottomBar from '../../src/components/BottomBar.jsx'
 import Calculator from '../../src/components/Calculator.jsx'
 import PaneDivider from '../../src/components/PaneDivider.jsx'
+import MathText from '../../src/components/MathText.jsx'
 import QuestionScreen from '../../src/components/QuestionScreen.jsx'
 import SummaryScreen from '../../src/components/SummaryScreen.jsx'
 import TopBar from '../../src/components/TopBar.jsx'
@@ -74,9 +75,13 @@ test('the whole app renders its start screen without throwing', () => {
 })
 
 test('start screen reports the bank size per section', () => {
+  // Derived from the bank so this tracks the data instead of going stale every
+  // time questions are added.
+  const total = (section) => questions.filter((q) => q.section === section).length
   const html = render(<App />)
-  assert.match(html, /66 questions/, 'Reading and Writing total')
-  assert.match(html, /54 questions/, 'Math total')
+  assert.match(html, new RegExp(`${total('reading_writing')} questions`), 'R&W total')
+  assert.match(html, new RegExp(`${total('math')} questions`), 'Math total')
+  assert.equal(total('reading_writing') + total('math'), questions.length)
 })
 
 test('a question with a passage uses the split layout', () => {
@@ -512,6 +517,144 @@ test('the resize divider exposes its range', () => {
   assert.match(html, /aria-valuemin="320"/)
   assert.match(html, /aria-valuemax="900"/)
   assert.match(html, /tabindex="0"/, 'keyboard-reachable')
+})
+
+// --------------------------------------------------------------------------
+// exponent rendering
+// --------------------------------------------------------------------------
+
+// A real question whose stem and choices carry ^ notation.
+const withExponents = questions.find(
+  (q) => q.choices && q.stem.includes('^') && q.choices.some((c) => c.text.includes('^')),
+)
+
+test('exponents in the stem render as superscripts, not raw carets', () => {
+  assert.ok(withExponents, 'no question with exponents in stem and choices')
+  const html = render(<QuestionScreen {...questionProps(withExponents)} />)
+
+  const stemHtml = html.slice(html.indexOf('class="stem"'), html.indexOf('class="choices"'))
+  assert.match(stemHtml, /<sup>/, 'the stem should contain a superscript')
+  assert.doesNotMatch(stemHtml, /\^/, 'no raw caret should survive in the stem')
+})
+
+test('exponents in answer choices render as superscripts', () => {
+  const html = render(<QuestionScreen {...questionProps(withExponents)} />)
+  const choicesHtml = html.slice(html.indexOf('class="choices"'))
+  assert.match(choicesHtml, /<sup>/)
+  assert.doesNotMatch(choicesHtml, /\^/, 'no raw caret should survive in the choices')
+})
+
+test('a specific exponent lands in its own sup element', () => {
+  const html = render(<MathText text="12x^3 + 2x^(1/5)" />)
+  assert.equal(html, '12x<sup>3</sup> + 2x<sup>1/5</sup>')
+})
+
+test('explanations and wrong-choice reasons render exponents too', () => {
+  const question = questions.find(
+    (q) => q.wrong_explanations && Object.values(q.wrong_explanations).some((t) => t.includes('^')),
+  )
+  assert.ok(question, 'no wrong_explanations contain exponents')
+
+  const wrongPick = question.choices.find((c) => c.id !== question.correct).id
+  const html = render(
+    <QuestionScreen
+      {...questionProps(question, {
+        response: wrongPick,
+        submitted: true,
+        result: { correct: false, timeSeconds: 100 },
+      })}
+    />,
+  )
+  const feedbackHtml = html.slice(html.indexOf('class="feedback"'))
+  assert.match(feedbackHtml, /<sup>/)
+  assert.doesNotMatch(feedbackHtml, /\^/, 'no raw caret should survive in the feedback')
+})
+
+test('no raw caret survives anywhere in the bank once rendered', () => {
+  for (const question of questions) {
+    const html = render(
+      <QuestionScreen
+        {...questionProps(question, {
+          response: question.choices ? question.correct : '1',
+          submitted: true,
+          result: { correct: true, timeSeconds: 60 },
+        })}
+      />,
+    )
+    assert.doesNotMatch(html, /\^/, `${question.id} rendered a raw caret`)
+  }
+})
+
+// --------------------------------------------------------------------------
+// notes formatting, review mode, elimination
+// --------------------------------------------------------------------------
+
+test('research notes render as a real bulleted list', () => {
+  const notesQuestion = questions.find((q) => /following notes/i.test(q.passage ?? ''))
+  assert.ok(notesQuestion, 'expected a notes question')
+
+  const html = render(<QuestionScreen {...questionProps(notesQuestion)} />)
+  assert.match(html, /<ul class="notes">/, 'notes should be a list')
+  assert.match(html, /<li class="notes__item">/)
+
+  const bulletCount = (html.match(/notes__item/g) ?? []).length
+  assert.ok(bulletCount >= 3, `expected several notes, found ${bulletCount}`)
+  assert.doesNotMatch(html, /•/, 'the bullet glyph is drawn by CSS, not left in the text')
+})
+
+test('an ordinary stem is not turned into a list', () => {
+  const plain = questions.find((q) => !/following notes/i.test(q.passage ?? '') && !q.passage)
+  const html = render(<QuestionScreen {...questionProps(plain)} />)
+  assert.doesNotMatch(html, /<ul class="notes">/)
+})
+
+test('a reviewed question is shown read-only with its original answer', () => {
+  const question = questions.find((q) => q.choices)
+  const wrongPick = question.choices.find((c) => c.id !== question.correct).id
+  const html = render(
+    <QuestionScreen
+      {...questionProps(question, {
+        response: wrongPick,
+        submitted: true,
+        reviewing: true,
+        result: { correct: false, timeSeconds: 70 },
+      })}
+    />,
+  )
+  assert.match(html, /Reviewing an answered question/)
+  assert.match(html, /choice is-wrong/, 'the original answer is still marked')
+  assert.match(html, /disabled/, 'choices are not re-answerable')
+})
+
+test('the eliminator offers a cross-out control for each choice when on', () => {
+  const question = questions.find((q) => q.choices)
+  const html = render(
+    <QuestionScreen {...questionProps(question, { eliminatorOn: true })} />,
+  )
+  const strikes = (html.match(/class="strike/g) ?? []).length
+  assert.equal(strikes, question.choices.length, 'one cross-out control per choice')
+  assert.match(html, /Cross out choice A/)
+})
+
+test('an eliminated choice is struck through and can be restored', () => {
+  const question = questions.find((q) => q.choices)
+  const html = render(
+    <QuestionScreen
+      {...questionProps(question, { eliminatorOn: true, eliminated: ['A', 'C'] })}
+    />,
+  )
+  assert.match(html, /is-eliminated/)
+  assert.match(html, /Restore choice A/)
+  assert.match(html, /Restore choice C/)
+})
+
+test('the start screen offers adaptive plus the three difficulty levels', () => {
+  const html = render(<App />)
+  assert.match(html, /Adaptive/)
+  assert.match(html, />Easy</)
+  assert.match(html, />Medium</)
+  assert.match(html, />Hard</)
+  assert.match(html, /questions get harder when you answer correctly/i)
 })
 
 test('every question in the bank renders in both answered and unanswered states', () => {

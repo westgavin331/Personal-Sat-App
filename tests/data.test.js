@@ -12,10 +12,20 @@ const BANK = JSON.parse(
 const multipleChoice = BANK.filter((q) => q.choices)
 const freeResponse = BANK.filter((q) => !q.choices)
 
+// Exact totals, so a truncated or half-written questions.json fails loudly.
+// Bump these when questions are added to the bank.
 test('the bank has the expected shape', () => {
-  assert.equal(BANK.length, 120)
-  assert.equal(multipleChoice.length, 106)
-  assert.equal(freeResponse.length, 14)
+  assert.equal(BANK.length, 240)
+  assert.equal(multipleChoice.length, 212)
+  assert.equal(freeResponse.length, 28)
+  assert.equal(multipleChoice.length + freeResponse.length, BANK.length)
+})
+
+test('both practice tests are present and did not overwrite each other', () => {
+  const practiceTest5 = BANK.filter((q) => q.id.startsWith('pt5-'))
+  const original = BANK.filter((q) => !q.id.startsWith('pt5-'))
+  assert.equal(original.length, 120, 'the original bank should be intact')
+  assert.equal(practiceTest5.length, 120, 'practice test 5 should be appended in full')
 })
 
 test('every multiple-choice question explains exactly its wrong choices', () => {

@@ -45,6 +45,15 @@ button {
   color: inherit;
 }
 
+/* Exponents parsed out of the question text's `^` notation. line-height:0 stops
+   a raised digit from stretching the line box, which would otherwise make
+   paragraphs containing maths sit unevenly against ones that don't. */
+sup {
+  font-size: 0.72em;
+  line-height: 0;
+  vertical-align: super;
+}
+
 /* ---------------------------------------------------------------- shell -- */
 
 .app {
@@ -175,6 +184,121 @@ button {
 
 .passage p:last-child,
 .stem p:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------- visuals -- */
+
+/* Charts, tables and geometry figures shown above the stem. */
+
+.visual {
+  margin: 0 0 22px;
+  padding: 14px 16px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.visual__title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.visual__body {
+  min-width: 0;
+}
+
+/* Quiet marker: the figure was redrawn from a description of the original. */
+.visual__badge {
+  margin: 8px 0 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.visual__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 260px;
+}
+
+/* Wide tables scroll inside the figure rather than stretching the column. */
+.visual__tablewrap {
+  overflow-x: auto;
+}
+
+.visual__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.visual__table th,
+.visual__table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line-soft);
+  text-align: left;
+  vertical-align: top;
+}
+
+.visual__table thead th {
+  border-bottom: 1px solid var(--line);
+  font-weight: 700;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.visual__table tbody th {
+  font-weight: 600;
+}
+
+.visual__table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.visual__table tr:last-child td,
+.visual__table tr:last-child th {
+  border-bottom: none;
+}
+
+/* Recharts injects its own focus outline on the SVG wrapper; keep it quiet. */
+.visual .recharts-wrapper:focus {
+  outline: none;
+}
+
+/* ---------------------------------------------------------------- notes -- */
+
+/* Research-notes questions present the student's notes as a bulleted list, the
+   way Bluebook does, rather than as bullet characters inside a paragraph. */
+
+.notes {
+  list-style: none;
+  margin: 0 0 16px;
+  padding: 0;
+}
+
+.notes__item {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 8px;
+}
+
+.notes__item::before {
+  content: '•';
+  position: absolute;
+  left: 6px;
+  top: 0;
+  color: var(--ink);
+}
+
+.notes__item:last-child {
   margin-bottom: 0;
 }
 
@@ -451,6 +575,9 @@ button {
   background: var(--surface);
   border-radius: var(--radius);
   padding: 16px 18px;
+  /* Explanation prose is stated explicitly rather than inherited, so it stays
+     full-strength black for readability against the tinted panel. */
+  color: var(--ink);
 }
 
 .feedback__label {
@@ -525,7 +652,7 @@ button {
 
 .whynot__text {
   font-size: 15px;
-  color: var(--muted);
+  color: var(--ink);
 }
 
 /* --------------------------------------------------------------- buttons -- */
@@ -608,6 +735,68 @@ button {
 .tool__icon {
   font-size: 14px;
   line-height: 1;
+}
+
+/* ------------------------------------------------ difficulty + reviewing -- */
+
+.difficulty {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+.chip:hover {
+  border-color: var(--muted);
+  color: var(--ink);
+}
+
+.chip.is-on {
+  border-color: var(--blue);
+  background: var(--blue-soft);
+  color: var(--blue);
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+
+.difficulty__hint {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Banner shown when stepping back through answered questions. */
+.reviewnote {
+  margin: 0 0 16px;
+  padding: 9px 14px;
+  border-radius: var(--radius);
+  background: var(--blue-soft);
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Navigator cells became buttons once back-navigation existed. */
+.navcell--link {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.navcell--link:hover {
+  border-color: var(--blue);
+}
+
+.navcell--viewing {
+  box-shadow: inset 0 0 0 2px var(--blue);
 }
 
 /* ---------------------------------------------------------------- toast -- */

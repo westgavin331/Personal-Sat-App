@@ -5,3 +5,4 @@
 
 import './flow.test.js'
 import './render.test.jsx'
+import './visuals.test.jsx'
